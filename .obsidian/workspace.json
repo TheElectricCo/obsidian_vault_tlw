@@ -457,51 +457,7 @@
       "farore-session-recorder:Tales from Farore — open het kompas": false
     }
   },
-  "floating": {
-    "id": "02e2c39a77d8a7bd",
-    "type": "floating",
-    "children": [
-      {
-        "id": "34488e9e26e1229b",
-        "type": "window",
-        "children": [
-          {
-            "id": "be674112143bada0",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "7d745380c3933dbb",
-                "type": "leaf",
-                "state": {
-                  "type": "atlas-vtt-local-player",
-                  "state": {
-                    "tabId": "tab-1793031122505-z9hbmz",
-                    "filePath": "atlas-vtt/collections/The Last Wish/scenes/Meletis.atlasmap",
-                    "frozen": false,
-                    "camera": {
-                      "centerX": 1275,
-                      "centerY": 1015.5,
-                      "scale": 0.2936470588235294
-                    }
-                  },
-                  "icon": "presentation",
-                  "title": "Player view"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 352,
-        "y": 95,
-        "width": 1024,
-        "height": 800,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "7d745380c3933dbb",
+  "active": "ec8707c6c3484fea",
   "lastOpenFiles": [
     "The Last Wish/Sessions/Opnames/Farore/2026-10-29T19-22-06-856Z-85d7fb5b/Verslag-2026-10-29T21-00-05-684Z-37230a14.md",
     "The Last Wish/Sessions/002 - Akros/Voorbereiding.md",
