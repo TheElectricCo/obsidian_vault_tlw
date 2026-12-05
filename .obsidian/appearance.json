@@ -8,5 +8,6 @@
   "monospaceFontFamily": "Monaco,Andale Mono",
   "enabledCssSnippets": [
     "base-edition-monsters"
-  ]
+  ],
+  "showRibbon": true
 }
