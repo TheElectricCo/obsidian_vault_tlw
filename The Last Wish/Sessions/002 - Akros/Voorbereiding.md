@@ -5,6 +5,7 @@
 		- c) de Iroaanse spelen beginnen
 	- battlemap (om te tonen) van het huis van de gebroken speer 
 	- battlemap van de gouden lier
+	- 
 	- VR Locaties!
 
 - Helden komen toe vanuit de brug van Pharagax:
