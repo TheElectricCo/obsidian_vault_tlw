@@ -26,9 +26,9 @@
               "type": "ttrpg-tools-screen-controller",
               "state": {
                 "payload": {
-                  "kind": "video",
-                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Scenery/Akros/07-House-Of-The-Golden-Spear_Animated.mp4?1792941262276",
-                  "filePath": "The Last Wish/Artefacts/Scenery/Akros/07-House-Of-The-Golden-Spear_Animated.mp4"
+                  "kind": "image",
+                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Sessions/002%20-%20Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg?1796907246817",
+                  "filePath": "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg"
                 }
               },
               "icon": "layout-dashboard",
@@ -82,9 +82,35 @@
               "icon": "lucide-file",
               "title": "07-House-Of-The-Golden-Spear_Animated"
             }
+          },
+          {
+            "id": "faf48b295d779c84",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "03-Veilinghuis-Geschilderd"
+            }
+          },
+          {
+            "id": "144ad87e46bd999d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Last Wish/Players/Darius Voss.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Darius Voss"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -376,9 +402,9 @@
                   "type": "ttrpg-tools-screen-view",
                   "state": {
                     "payload": {
-                      "kind": "video",
-                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Scenery/Akros/07-House-Of-The-Golden-Spear_Animated.mp4?1792941262276",
-                      "filePath": "The Last Wish/Artefacts/Scenery/Akros/07-House-Of-The-Golden-Spear_Animated.mp4"
+                      "kind": "image",
+                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Sessions/002%20-%20Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg?1796907246817",
+                      "filePath": "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg"
                     }
                   },
                   "icon": "monitor-up",
@@ -398,8 +424,10 @@
       }
     ]
   },
-  "active": "163fb67e056ee23d",
+  "active": "144ad87e46bd999d",
   "lastOpenFiles": [
+    "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg",
+    "The Last Wish/Artefacts/Scenery/Akros/07-House-Of-The-Golden-Spear_Animated.mp4",
     "The Last Wish/Artefacts/Scenery/Akros/07-House-of-the-Golden-Spear.png",
     "The Last Wish/Artefacts/Scenery/Akros/Sessie-02-04-Huis-van-de-Gouden-Lier-Sfeer.png",
     "The Last Wish/Artefacts/Scenery/Akros/Sessie-02-03-Veilinghuis-Sfeer.png",
@@ -410,7 +438,6 @@
     "The Last Wish/Artefacts/Scenery/Akros/30-East-Gate.png",
     "The Last Wish/Artefacts/Scenery/Akros/29-The-Pilgrim-Road.png",
     "The Last Wish/Artefacts/Scenery/Akros/25-The-Ember-Anvil.png",
-    "The Last Wish/Artefacts/Scenery/Akros/24-The-Spear-and-Shield.png",
     "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
     "The Last Wish/Sessions/002 - Akros/Personages/CYMEDE.md",
     "The Last Wish/Sessions/002 - Akros/Personages/IANTHE.md",
@@ -447,7 +474,6 @@
     "Untitled 1.base",
     "Untitled 1.canvas",
     "The Last Wish/Artefacts/Scenery/Music/Sanctuary_of_Katachton_2026-10-29T180325.mp3",
-    "The Last Wish/Sessions/Opnames/Farore/2026-10-29T19-22-06-856Z-85d7fb5b/Audio/00096-95-00.wav",
     "Untitled.canvas"
   ]
 }
