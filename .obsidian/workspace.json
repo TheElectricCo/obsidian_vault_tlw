@@ -27,8 +27,8 @@
               "state": {
                 "payload": {
                   "kind": "image",
-                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Maps/Akros.png?1792938703507",
-                  "filePath": "The Last Wish/Artefacts/Maps/Akros.png"
+                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Sessions/002%20-%20Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg?1796907099079",
+                  "filePath": "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg"
                 }
               },
               "icon": "layout-dashboard",
@@ -65,18 +65,16 @@
             "id": "eef238a54f9ac801",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
-                "mode": "source",
-                "source": false
+                "file": "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg"
               },
-              "icon": "lucide-file",
-              "title": "002 - Akros - Draaiboek"
+              "icon": "lucide-image",
+              "title": "02-Wachthuis-Geschilderd"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -369,8 +367,8 @@
                   "state": {
                     "payload": {
                       "kind": "image",
-                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Maps/Akros.png?1792938703507",
-                      "filePath": "The Last Wish/Artefacts/Maps/Akros.png"
+                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Sessions/002%20-%20Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg?1796907099079",
+                      "filePath": "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg"
                     }
                   },
                   "icon": "monitor-up",
@@ -390,17 +388,18 @@
       }
     ]
   },
-  "active": "eef238a54f9ac801",
+  "active": "163fb67e056ee23d",
   "lastOpenFiles": [
-    "The Last Wish/Artefacts/Maps/Akros.png",
+    "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis.jpg",
     "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
+    "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
+    "The Last Wish/Artefacts/Maps/Akros.png",
     "The Last Wish/Sessions/002 - Akros/Personages/IANTHE.md",
     "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4",
     "The Last Wish/Artefacts/Scenery/Akros/03-Lower-Gate.png",
     "The Last Wish/Artefacts/Scenery/Akros/04-Upper-Gate.png",
     "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros.png",
     "The Last Wish/Sessions/002 - Akros/Muziek - Sessie 2.md",
-    "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
     "The Last Wish/Artefacts/Items/Loep van de Tweede Blik.md",
     "The Last Wish/Sessions/002 - Akros/De Nachtmerrie van Plink.md",
     "The Last Wish/Sessions/002 - Akros/Voorbereiding.md",
@@ -416,7 +415,6 @@
     "The Last Wish/Sessions/002 - Akros/Battlemaps/05-Nachtelijke-straten.jpg",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/04-Huis-van-de-Gouden-Lier.jpg",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg",
-    "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis.jpg",
     "The Last Wish/Artefacts/NPCS/Akros/07 - Theron Kalies - Meester van het Laatste Bod.md",
     "D&D 5E/Base Edition/Monsters/Thug.md",
     "D&D 5E/Mythic Oddysseys Of Theros/Monsters/Fleecemane Lion.md",
