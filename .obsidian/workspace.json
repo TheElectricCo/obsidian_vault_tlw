@@ -11,17 +11,32 @@
             "id": "1adb8053a385846d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "video",
               "state": {
-                "file": "The Last Wish/Sessions/002 - Akros/Muziek - Sessie 2.md",
-                "mode": "source",
-                "source": false
+                "file": "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4"
               },
               "icon": "lucide-file",
-              "title": "Muziek - Sessie 2"
+              "title": "02-Colossus-of-Akros_Animated"
+            }
+          },
+          {
+            "id": "163fb67e056ee23d",
+            "type": "leaf",
+            "state": {
+              "type": "ttrpg-tools-screen-controller",
+              "state": {
+                "payload": {
+                  "kind": "video",
+                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4?1792940171477",
+                  "filePath": "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4"
+                }
+              },
+              "icon": "layout-dashboard",
+              "title": "Player screen controller"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -294,10 +309,52 @@
       "farore-session-recorder:Tales from Farore — open het kompas": false
     }
   },
-  "active": "1adb8053a385846d",
+  "floating": {
+    "id": "f549021776a490e8",
+    "type": "floating",
+    "children": [
+      {
+        "id": "902727cadbf098dc",
+        "type": "window",
+        "children": [
+          {
+            "id": "ab7e9109f68f98fa",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "fcb6a18388ee5362",
+                "type": "leaf",
+                "state": {
+                  "type": "ttrpg-tools-screen-view",
+                  "state": {
+                    "payload": {
+                      "kind": "video",
+                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4?1792940171477",
+                      "filePath": "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4"
+                    }
+                  },
+                  "icon": "monitor-up",
+                  "title": "Screen"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 352,
+        "y": 95,
+        "width": 1024,
+        "height": 800,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "fcb6a18388ee5362",
   "lastOpenFiles": [
-    "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
+    "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros.png",
     "The Last Wish/Sessions/002 - Akros/Muziek - Sessie 2.md",
+    "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
     "The Last Wish/Artefacts/Items/Loep van de Tweede Blik.md",
     "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
     "The Last Wish/Sessions/002 - Akros/De Nachtmerrie van Plink.md",
@@ -336,7 +393,6 @@
     "The Last Wish/Locations/Akros/THE AKROAN - Army of Akros.md",
     "The Last Wish/Locations/Akros/De brug van Phanarax.md",
     "The Last Wish/Locations/Akros/AKROS - The city of wishes.md",
-    "The Last Wish/Sessions/002 - Akros/Untitled.md",
     "The Last Wish/Sessions/002 - Akros/Personages",
     "The Last Wish/Sessions/Opnames/Farore/2026-10-29T19-22-06-856Z-85d7fb5b/Audio/00097-96-00.wav",
     "Untitled 2.canvas",
