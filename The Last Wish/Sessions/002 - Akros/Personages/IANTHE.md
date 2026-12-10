@@ -13,7 +13,7 @@ tags:
   - npc/akros
   - personageblad
 ---
-
+sc
 # Ianthe — Aanvoerder van de Koninklijke Wacht
 
 ![[The Last Wish/Artefacts/NPCS/Akros/Portretten/02-Ianthe-v2.png|400]]

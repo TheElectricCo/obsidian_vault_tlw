@@ -40,6 +40,7 @@ tags:
 | **Anax** | Koning van Akros; maanden geleden vertrokken naar het orakel, sindsdien vermist | — |
 | **Het Orakel** | Verklaart de dromen van Anax; te vinden bij het Oog van Klothys | [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Oracle\|Oracle]] |
 | **Phenax** | Spreekt uit de schaduwen (alleen bij optie 2). Zijn oude naam is **Varyas** | — |
+| **Morcath** | Necromancer op weg naar het godendom; lokte Anax weg en stal zijn lichaam. Niet in beeld deze sessie | [[1ste versie overkoepelend verhaal#Anax en Morcath\|Achtergrond]] |
 
 ---
 
@@ -246,7 +247,6 @@ Ze laat de groep opsluiten.
 - [ ] **Naam van het veilinghuis:** de handgeschreven notities spreken van het *Huis van de Gebroken Speer*; de stadskaart en [[07 - Theron Kalies - Meester van het Laatste Bod|Theron Kalies]] van het *Huis van de Gouden Speer*.
 - [ ] **De troonzaal:** de notities plaatsen de audiëntie in de *War Foundry*. In de [[Akros - Scenery Gallery|galerij]] is nr. 14 een gieterij. Het [[The Last Wish/Artefacts/Scenery/Akros/05-Akropolis-of-Iroas.png|Akropolis van Iroas]] (05) of het [[The Last Wish/Artefacts/Scenery/Akros/09-Military-Headquarters.png|Militair Hoofdkwartier]] (09) past mogelijk beter als beeld.
 - [ ] **Cymede en Macar:** oudere notities noemen Macar koning en Cymede kanselier. Dit draaiboek volgt de nieuwe opzet: Anax koning, Cymede koningin.
-- [ ] **‘Morcath’:** staat in de personagelijst van de handgeschreven notities, zonder verdere uitwerking.
 - [ ] **Battlemaps:** het veilinghuis en de Gouden Lier (zie [[Voorbereiding]]).
 
 ---
