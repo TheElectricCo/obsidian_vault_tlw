@@ -14,7 +14,7 @@ tags:
 *De stealthmissie van sessie 2: van de cel, door de slapende stad, naar de kluis van het veilinghuis.*
 
 > [!abstract] In één oogopslag
-> **Wanneer:** alleen bij [[002 - Akros - Draaiboek#Optie 2 — Cymede is niet overtuigd|optie 2]], nadat Phenax uit de schaduwen heeft gesproken.
+> **Wanneer:** bij [[002 - Akros - Draaiboek#Optie 2 — Cymede is niet overtuigd|optie 2]], als de groep in de nacht vóór de arena door de open celdeur vlucht, of na een verloren [[Het Oordeel van Iroas - Arena|gevecht in de arena]].
 > **Doel:** ongezien het veilinghuis bereiken en het masker van Varyas bemachtigen.
 > **Verloop:** het wachthuis → de kazernewijk → de Agora → de straten onder het terras → het veilinghuis → de kluis → Phenax spreekt.
 > **Motor:** de **Onrust** van de stad, een teller van 0 tot 6.

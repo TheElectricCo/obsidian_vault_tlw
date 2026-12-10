@@ -219,7 +219,7 @@ Laat de eerste teruggroeiende koppen goed zien. Daarna mag een Intelligence (Nat
 
 | Op de kaart | Wat het doet |
 | --- | --- |
-| **Vier gebroken zuilen** | Elk 5 ft breed en 10 ft hoog. Volledige dekking voor wie erachter staat. Beklimmen: Strength (Athletics) **DC 12**; wie bovenop staat, is buiten bereik van een beet van 10 ft niet, maar wel boven het gewoel. |
+| **Vier gebroken zuilen** | Elk 5 ft breed en 10 ft hoog. Volledige dekking voor wie erachter staat. Beklimmen: Strength (Athletics) **DC 12**. Wie bovenop staat, blijft binnen bereik van beide monsters. |
 | **Twee omgevallen zuilstukken** | Halve dekking. Moeilijk terrein om overheen te gaan. |
 | **Het altaar van Iroas** (midden) | Een vuur dat niet dooft. Een wapen of pijl erin steken kost een bonusactie; de volgende treffer doet **1 vuurschade** extra. Tegen de Hydra is dat genoeg. |
 | **Zes vuurschotels** langs de wand | Omgooien als actie: 5 ft vierkant brandend zand, **1d6 vuurschade** voor wie erin begint of eindigt, tot het eind van de volgende ronde. |

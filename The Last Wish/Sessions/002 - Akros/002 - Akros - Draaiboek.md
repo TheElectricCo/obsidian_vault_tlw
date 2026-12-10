@@ -19,7 +19,7 @@ tags:
 > **Verloop:** de Kolossus → het gastenverblijf → de troonzaal → bondgenoot óf gevangene.
 > **Kalender:** veiling en opening van de Iroaanse Spelen over 2 dagen, zangwedstrijd over 3 dagen.
 > **Kern:** de helden zeggen gestuurd te zijn door koning Anax. Anax is al maanden vermist. Zijn vrouw wil weten wie hier liegt.
-> **Uitkomst:** Cymede overtuigd → het spoor naar het Oog van Klothys. Cymede niet overtuigd → de cel, en een stem uit de schaduw.
+> **Uitkomst:** Cymede overtuigd → het spoor naar het Oog van Klothys. Cymede niet overtuigd → het oordeel van Iroas in de arena, met een nacht in de cel ervoor en een stem uit de schaduw.
 
 ## Verwijzingen
 
@@ -27,6 +27,7 @@ tags:
 - **Personages:** [[Arowel Starweaver]] · [[Darius Voss]] · [[Dorian Veldt]] · [[Plink Bugmoss (RIB)]]
 - **Persoonlijke draden en veiling:** [[Voorbereiding]]
 - **Battlemaps:** [[Battlemaps - Sessie 2]]
+- **Arena (optie 2):** [[Het Oordeel van Iroas - Arena]]
 - **Stealthmissie (optie 2):** [[Nacht over Akros - Stealth]]
 - **Vorige sessie:** [[001 - Phanarax Brug]]
 - **Stad:** [[The Last Wish/Artefacts/Maps/Akros.png|Stadskaart]] · [[Akros - Scenery Gallery]] · [[Akros - NPC-overzicht]]
@@ -224,12 +225,14 @@ Het probleem van de groep: ze zijn niet door Anax gestuurd. Wie hen wél stuurde
 ```mermaid
 flowchart TD
     A[Audiëntie bij Cymede] -->|overtuigd| B[Optie 1 — Bondgenoot]
-    A -->|niet overtuigd| C[Optie 2 — Gevangene]
+    A -->|niet overtuigd| C[Optie 2 — Het oordeel van Iroas]
     B --> D[Spoor naar het orakel]
     D --> E[Oog van Klothys]
-    C --> F[Nacht in de cel: de schaduwen]
-    F --> G[Phenax eist het masker van Varyas]
-    G --> H[Nacht over Akros: stealth en heist]
+    C --> F[Nacht in de cel: Phenax spreekt]
+    F -->|blijven| G[Dag 2: de arena, Cycloop of Hydra]
+    F -->|vluchten| H[Nacht over Akros: stealth en heist]
+    G -->|winst| D
+    G -->|verlies| H
 ```
 
 ### Optie 1 — Cymede is overtuigd
@@ -260,18 +263,30 @@ Ze gelooft dat deze groep haar kan helpen, en geeft hun wat haar eigen mensen ni
 
 ### Optie 2 — Cymede is niet overtuigd
 
-Ze laat de groep opsluiten.
+Ze laat de goden beslissen. De groep moet morgen in de arena vechten tegen een Cycloop of een Hydra, als voorvertoning van de Iroaanse Spelen. De volledige uitwerking staat in **[[Het Oordeel van Iroas - Arena]]**.
 
 > [!quote] Voorlezen — het vonnis
-> Cymede luistert tot het laatste woord. Dan kijkt ze niet meer naar jullie, maar naar Ianthe.
+> Cymede luistert tot het laatste woord. Dan kijkt ze niet meer naar jullie, maar naar de lege troon achter haar.
 >
-> **‘Ze liegen, of ze zijn voorgelogen. Ik weet nog niet welke van de twee, en ik heb vannacht geen tijd om het te leren.’**
+> **‘Ze liegen, of ze zijn voorgelogen. Ik kan het verschil niet zien. En ik ben het moe om te raden wat mijn man gewild zou hebben.’**
 >
-> Ze draait zich om en begint de trap te beklimmen.
+> Ze draait zich om naar de zaal, en haar stem wordt die van een koningin.
 >
-> **‘Sluit ze op. Geef ze te eten. Morgen vraag ik het opnieuw, en dan vraag ik het anders.’**
+> **‘Overmorgen openen wij de Spelen. Dan zal Akros zien dat het een troon heeft, ook als er niemand op zit. Maar morgen, vóór de Spelen, geef ik de stad iets ouders.’**
+>
+> **‘Deze vier zeggen dat Iroas hun daden heeft bekrachtigd. Goed. Laat hem het nog eens doen, waar iedereen het kan zien.’**
+>
+> De speer tikt op het marmer. Eén keer.
+>
+> **‘Het zand. Morgen op het middaguur. Wat de god laat staan, zal ik geloven.’**
+>
+> Ze begint de trap te beklimmen en kijkt niet meer om.
+>
+> **‘Geef ze te eten. Geef ze een bed. Niemand vecht voor Iroas op een lege maag.’**
 
-De groep gaat terug naar het wachthuis. De deuren gaan nu op slot, en de wapens blijven achter in de voorraadkamer.
+De groep gaat terug naar het wachthuis. De deuren gaan nu op slot, en de wapens blijven achter in de voorraadkamer tot de ochtend.
+
+**De nacht** geeft de groep een keuze. Phenax opent de celdeur: wie vlucht, gaat op het masker af en mist de arena; wie blijft, vecht morgen uitgerust.
 
 > [!quote] Voorlezen — de nacht
 > De stad wordt stil op de manier van een legerkamp: niet omdat iedereen slaapt, maar omdat het bevolen is.
@@ -293,7 +308,7 @@ De groep gaat terug naar het wachthuis. De deuren gaan nu op slot, en de wapens 
 >
 > De stem komt van nergens en van overal: uit de hoek achter het bed, van onder de deur, uit de plooi van een mantel. Ze klinkt geamuseerd, en heel moe.
 >
-> **‘Jullie zijn een eind gekomen. Een brug over, een poort door, en binnen één dag in een cel. Ik had op twee dagen gerekend.’**
+> **‘Jullie zijn een eind gekomen. Een brug over, een poort door, en binnen één dag in een cel, met een afspraak in het zand. Ik had op twee dagen gerekend.’**
 >
 > **‘Luister, want ik zeg het één keer. Ik ben bestolen. Verraden, door iemand die ik zelf de weg heb gewezen. Wat men mij heeft afgenomen, is een gezicht. Een oud gezicht, van goud. In deze stad noemen ze het het masker van Varyas, en ze zijn van plan het te verkopen aan wie het meeste biedt.’**
 >
@@ -301,7 +316,7 @@ De groep gaat terug naar het wachthuis. De deuren gaan nu op slot, en de wapens 
 >
 > Het slot van de celdeur draait, langzaam, zonder sleutel.
 >
-> **‘Haal het. Breng het mij. De nacht is van jullie, tot hij op is.’**
+> **‘Haal het. Breng het mij. De deur is open; of jullie erdoor gaan of morgen voor de koningin gaan bloeden, moeten jullie zelf weten. De nacht is van jullie, tot hij op is.’**
 >
 > De fakkel vlamt weer op. De schaduwen liggen waar schaduwen horen te liggen.
 
@@ -320,7 +335,9 @@ De groep gaat terug naar het wachthuis. De deuren gaan nu op slot, en de wapens 
 
 **Phenax spreekt een tweede keer** zodra de groep het masker in handen heeft, in de kluis van het veilinghuis. Die toespraak staat in [[Nacht over Akros - Stealth#Phenax spreekt]].
 
-**Vervolg:** de celdeur staat open. De groep moet ongezien door de stad en het masker bemachtigen in het veilinghuis. De volledige uitwerking staat in **[[Nacht over Akros - Stealth]]**: de Onrust-teller, vier etappes, de patrouilles op de kaart en de kluis. Zie ook *Darius & de veiling* in [[Voorbereiding]] en [[07 - Theron Kalies - Meester van het Laatste Bod|Theron Kalies]].
+**Vervolg als ze blijven:** de ochtend brengt de arena. Zie [[Het Oordeel van Iroas - Arena]].
+
+**Vervolg als ze vluchten:** de celdeur staat open. De groep moet ongezien door de stad en het masker bemachtigen in het veilinghuis. De volledige uitwerking staat in **[[Nacht over Akros - Stealth]]**: de Onrust-teller, vier etappes, de patrouilles op de kaart en de kluis. Zie ook *Darius & de veiling* in [[Voorbereiding]] en [[07 - Theron Kalies - Meester van het Laatste Bod|Theron Kalies]].
 
 ---
 
@@ -331,6 +348,7 @@ De dag van aankomst is dag 1.
 | Wanneer | Dag | Wat |
 | --- | --- | --- |
 | Vandaag | 1 | Aankomst, het gastenverblijf, de audiëntie bij Cymede |
+| Morgen | 2 | *Alleen bij optie 2:* het oordeel van Iroas in de arena, op het middaguur |
 | Over 2 dagen | 3 | **De veiling** in het veilinghuis · **Opening van de Iroaanse Spelen** |
 | Over 3 dagen | 4 | **De zangwedstrijd** in het Huis van de Gouden Lier |
 

@@ -21,6 +21,7 @@ Vijf geschilderde plattegronden van bovenaf voor [[002 - Akros - Draaiboek|De Le
 | 03 — Veilinghuis | 2800 × 1820 | 40 × 26 | Nacht | De heist en de kluis met het masker ([[Nacht over Akros - Stealth#Etappe 4 · Het veilinghuis\|Nacht over Akros]]) |
 | 04 — Huis van de Gouden Lier | 2520 × 1960 | 36 × 28 | Dag | De zangwedstrijd ([[Voorbereiding]]) |
 | 05 — Nachtelijke straten | 2800 × 1960 | 40 × 28 | Nacht | [[Nacht over Akros - Stealth#Etappe 3 · De straten onder het terras\|De stealthmissie]] |
+| 06 — Arena | 2800 × 2100 | 40 × 30 | Dag | [[Het Oordeel van Iroas - Arena\|Het oordeel van Iroas]] |
 
 ## 01 — Troonzaal
 
@@ -106,6 +107,22 @@ Daken zijn beklimbaar en tellen als terrein.
 - **Onder:** de Onderstraat langs de stadsmuur, waar de groep de kaart op komt.
 
 Gebruik: [[Nacht over Akros - Stealth]].
+
+## 06 — Arena
+
+![[06-Arena.jpg]]
+
+Getekende kaart met ingebakken raster; er is nog geen geschilderde versie. Het zand is 140 bij 100 ft.
+
+- **Links:** de deelnemerstunnel, met wapenrekken, schilden en kruiken lampolie aan weerszijden.
+- **Rechts:** het beestenhek met valhek.
+- **Boven:** de loge van de koningin.
+- **Midden:** het altaar van Iroas met een vuur dat niet dooft.
+- **Rond het midden:** vier gebroken zuilen en twee omgevallen zuilstukken als dekking.
+- **Boven en onder:** twee kettingen met ankerringen in het zand.
+- **Langs de wand:** zes vuurschotels.
+
+Gebruik: [[Het Oordeel van Iroas - Arena]].
 
 ---
 
@@ -241,4 +258,10 @@ Laat bij deze kaart *roofs removed* weg uit de gedeelde stijlprompt: de daken ho
 
 ```text
 A hillside neighbourhood at night, seen strictly from above with roofs ON: buildings appear as terracotta tiled roofs with ridge lines, some with small open inner courtyards. Night scene: cool blue moonlight, small pools of warm orange light around bronze fire bowls, deep shadows in the alleys. Along the top edge runs a high retaining wall with a paved terrace and cypress trees above it; on the left a wide monumental staircase with a fire bowl on each side climbs to the terrace, and right of centre a narrow service stair climbs to a small wooden gate in the wall. Below the wall runs a broad cobbled upper street with four fire bowls, a small guard post under a red awning and a statue on a plinth. Below that, three rows of houses separated by cobbled streets and very narrow alleys. In the centre of the middle row, instead of a house, a small paved square with a round stone fountain, three market stalls with striped awnings and a stack of crates. Left of the square, a tavern with warm light spilling from its door and windows and a cart parked outside. A narrow lane above the square is crossed by laundry lines hung from roof to roof. Crates and amphorae are stacked against walls in several alleys. Along the bottom edge runs a broad lower street with a well, bordered by the city wall.
+```
+
+### 06 — Arena
+
+```text
+An ancient Greek fighting arena in bright midday sun, seen strictly from above. A large oval floor of pale raked sand with a few old dark stains, enclosed by a dark stone wall and surrounded by five rising tiers of empty stone seating cut by radial stairways. On the left, a paved participants' tunnel opens onto the sand, flanked by wooden weapon racks with spears, round bronze shields and clay oil jars. On the right, a wide dark beast gate with a raised iron portcullis. At the top centre, a royal box with a burgundy floor, gold trim, a stone seat and two red banners. In the exact centre of the sand, a round stone altar with a burning bronze fire bowl. Four broken stone columns stand around the centre, and two fallen column drums lie on the sand. Two heavy iron chains lie on the sand, one near the top and one near the bottom, each anchored to iron rings. Six bronze fire bowls stand along the inside of the arena wall.
 ```
