@@ -72,7 +72,7 @@ De nummers volgen het overzicht van de sfeerbeelden: **21 Woonwijk, 22 Archief d
 
 - Het brugavontuur draait om drie stiltegrotten en de doorgangen van Iroas en Erebos. Deze NPC’s kunnen getuigenissen en zichtbare schade onderzoeken; zij kennen de oorsprong van de beproeving niet automatisch. De eerdere hinderlaag met het zwarte zegel maakt geen deel uit van deze versie.
 - Het overkoepelende verhaalconcept maakt de brug tijdens Akros’ afzondering tot de enige toegangsweg. De bergweg bij de afgebeelde Oostpoort biedt geen bruikbare omweg; Theris’ notitie behoudt die beperking.
-- Macar blijft [[MACAR - King of Akros|koning]] en [[CYMEDE - Chancellor|Cymede]] blijft kanselier. Nieuwe klerken, verzorgers en officieren vervangen hen niet.
+- [[ANAX - King of Akros|Anax]] is koning, maar al maanden vermist; zijn vrouw [[CYMEDE|Cymede]] regeert in zijn afwezigheid. Nieuwe klerken, verzorgers en officieren vervangen hen niet.
 - Geheimen beschrijven feiten over deze nieuwe plaatselijke verhalen; vermoedens van personages blijven vermoedens. Gebruik de gewone regels uit 2014 en alle Farore-huisregels voor worpen, kosten en diensten. Er worden geen nieuwe gevechtswaarden, spreuken, automatische gunsten of dialogen voor spelerspersonages voorgeschreven.
 
 ## Rassen en herkenningspunten

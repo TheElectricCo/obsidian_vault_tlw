@@ -341,7 +341,7 @@ Betrapt worden beëindigt de sessie niet. Het verandert haar.
 
 ## Vóór de sessie
 
-- [ ] Hoe laat is de veiling, en ligt het masker nu werkelijk in het huis? Zie de kalender in het [[002 - Akros - Draaiboek#Nog te beslissen vóór de sessie|draaiboek]].
+- [x] De veiling is over 2 dagen; het masker ligt tot dan in de kluis. Zie de [[002 - Akros - Draaiboek#Kalender|kalender]].
 - [ ] Wat staat er aan de binnenzijde van het masker, en wat gebeurt er als iemand het opzet?
 - [ ] Waar wil Phenax het masker ontvangen? De tekst zegt nu: bij de brug.
 - [ ] Is Theron Kalies vannacht in zijn kantoor?

@@ -19,7 +19,7 @@ tags:
 > Twee tikken van een speer op marmer, en een zaal vol soldaten houdt de adem in. Zij draagt geen kroon op de trap naar de lege troon. Zij heeft er geen nodig.
 
 > [!warning] Alleen voor de DM — samenhang met de campagne
-> Dit blad volgt de handgeschreven voorbereiding van sessie 2: **Cymede is de vrouw van koning Anax**, en Anax is al maanden vermist. Oudere notities noemen haar kanselier naast koning Macar ([[CYMEDE - Chancellor]], [[MACAR - King of Akros]], [[Akros - NPC-overzicht]]). Die notities zijn niet aangepast. De gevechtswaarden zijn nieuw, volgen de regels van 2014 en zijn opgebouwd op het [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Oracle|Oracle]].
+> **Cymede is de vrouw van koning [[ANAX - King of Akros|Anax]]**, en Anax is al maanden vermist. De gevechtswaarden zijn nieuw, volgen de regels van 2014 en zijn opgebouwd op het [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Oracle|Oracle]].
 
 ## In één oogopslag
 
@@ -53,7 +53,7 @@ Een vrouw met donker haar en bruine ogen, die iemand aankijkt tot hij zelf de bl
 
 ### Wat haar drijft
 
-- De Iroaanse Spelen naderen. Een koning hoort ze te openen.
+- De Iroaanse Spelen beginnen **over twee dagen**. Een koning hoort ze te openen.
 - Zonder Anax gaan er stemmen op dat hij dood is. De grote families dringen aan op een nieuw huwelijk, en zij heeft alle moeite om hun zwaarden van de troon te houden.
 - Vreemdelingen die beweren ‘in naam van Anax’ te komen, zijn voor haar een kans of een valstrik. Ze wil weten welke van de twee voordat de stad het hoort.
 

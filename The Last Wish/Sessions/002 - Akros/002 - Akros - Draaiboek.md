@@ -17,6 +17,7 @@ tags:
 > [!abstract] In één oogopslag
 > **Groep:** 4 personages van level 5.
 > **Verloop:** de Kolossus → het gastenverblijf → de troonzaal → bondgenoot óf gevangene.
+> **Kalender:** veiling en opening van de Iroaanse Spelen over 2 dagen, zangwedstrijd over 3 dagen.
 > **Kern:** de helden zeggen gestuurd te zijn door koning Anax. Anax is al maanden vermist. Zijn vrouw wil weten wie hier liegt.
 > **Uitkomst:** Cymede overtuigd → het spoor naar het Oog van Klothys. Cymede niet overtuigd → de cel, en een stem uit de schaduw.
 
@@ -39,7 +40,7 @@ tags:
 | **Bart with a T** | Akroan Hoplite die met de groep de Chimera versloeg; brengt hen de stad in | [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Akroan Hoplite\|Akroan Hoplite]] |
 | **Ianthe** | Aanvoerder van de koninklijke wacht; gastvrouw en bewaker | [[IANTHE]] |
 | **Cymede** | Koningin van Akros, vrouw van Anax | [[CYMEDE]] |
-| **Anax** | Koning van Akros; maanden geleden vertrokken naar het orakel, sindsdien vermist | — |
+| **Anax** | Koning van Akros; maanden geleden vertrokken naar het orakel, sindsdien vermist | [[ANAX - King of Akros\|Anax]] |
 | **Het Orakel** | Verklaart de dromen van Anax; te vinden bij het Oog van Klothys | [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Oracle\|Oracle]] |
 | **Phenax** | Spreekt uit de schaduwen (alleen bij optie 2). Zijn oude naam is **Varyas** | — |
 | **Morcath** | Necromancer op weg naar het godendom; lokte Anax weg en stal zijn lichaam. Niet in beeld deze sessie | [[1ste versie overkoepelend verhaal#Anax en Morcath\|Achtergrond]] |
@@ -130,8 +131,14 @@ Na een uur keert Ianthe terug. Ze zegt alleen: **‘Kom mee.’**
 
 ## 3 · De troonzaal
 
+*In het Militair Hoofdkwartier (kaartpunt 09). Kaart: [[Battlemaps - Sessie 2#01 — Troonzaal|01 Troonzaal]].*
+
+![[The Last Wish/Artefacts/Scenery/Akros/09-Military-Headquarters.png]]
+
 > [!quote] Voorlezen — de nadering
-> Het licht is verschoven terwijl jullie wachtten. Ianthe leidt jullie omhoog, trap na trap, tot de huizen ophouden en er nog maar één gebouw over is.
+> Het licht is verschoven terwijl jullie wachtten. Ianthe leidt jullie de kazernewijk in, langs oefenterreinen waar het stof nog hangt en wapenkamers waar brons op rekken wacht. Een vierkante doorgang geeft uit op een binnenplaats waar elke wapenstandaard en elke schildstapel zijn vaste plaats heeft. Ordonnansen kruisen elkaar onder de zuilengang, snel en zonder een woord, en geen van hen kijkt op.
+>
+> Aan het eind van die binnenplaats staat het hoofdkwartier van het Akroaanse leger. Sinds de koning weg is, wordt van hieruit ook de stad bestuurd.
 >
 > Het is van donker marmer, zwaar en somber tussen al het wit van de stad, alsof iemand een stuk van de nacht heeft uitgehouwen en hier heeft neergezet. Stenen hoplieten flankeren de trappen, tweemaal manshoog, elk met een vuurschotel aan zijn voeten; de vlammen geven hun gezichten een uitdrukking die ze overdag niet hebben. Boven de ingang lopen kantelen. Tussen de kantelen staan wachters, die jullie nakijken zonder hun hoofd te bewegen.
 >
@@ -190,7 +197,7 @@ Als het gesprek het toelaat, deelt ze het volgende:
 
 - Anax zei dat de goden hem in zijn dromen een **visioen** hadden gezonden. Hij moest het bij **het orakel** laten verklaren.
 - Dat is **maanden** geleden. Hij is niet teruggekeerd.
-- De **Iroaanse Spelen** naderen. Met zijn afwezigheid gaan er steeds meer stemmen op dat hij niet meer leeft.
+- De **Iroaanse Spelen** beginnen **over twee dagen**. Met zijn afwezigheid gaan er steeds meer stemmen op dat hij niet meer leeft.
 - De grote families dringen aan op een **nieuw huwelijk**. Cymede heeft alle moeite om hun zwaarden van de troon te houden.
 
 ### Cymede overtuigen
@@ -317,6 +324,22 @@ De groep gaat terug naar het wachthuis. De deuren gaan nu op slot, en de wapens 
 
 ---
 
+## Kalender
+
+De dag van aankomst is dag 1.
+
+| Wanneer | Dag | Wat |
+| --- | --- | --- |
+| Vandaag | 1 | Aankomst, het gastenverblijf, de audiëntie bij Cymede |
+| Over 2 dagen | 3 | **De veiling** in het veilinghuis · **Opening van de Iroaanse Spelen** |
+| Over 3 dagen | 4 | **De zangwedstrijd** in het Huis van de Gouden Lier |
+
+- **Voor Cymede:** de Spelen worden over twee dagen geopend, en een koning hoort dat te doen. Zoveel tijd heeft ze om Anax te vinden of een antwoord te hebben voor de families.
+- **Voor de heist:** het masker van Varyas is kavel XVII en ligt tot de veiling in de kluis. Wie het wil hebben zonder te bieden, heeft twee nachten.
+- **Voor [[Arowel Starweaver|Arowel]]:** de zangwedstrijd is over drie dagen, de dag na de veiling.
+
+---
+
 ## Lijsten voor aan tafel
 
 ### Eten en drinken
@@ -343,10 +366,7 @@ De groep gaat terug naar het wachthuis. De deuren gaan nu op slot, en de wapens 
 
 ## Nog te beslissen vóór de sessie
 
-- [ ] **Kalender:** wanneer is de veiling, wanneer de zangwedstrijd, wanneer beginnen de Iroaanse Spelen?
 - [ ] **Naam van het veilinghuis:** de handgeschreven notities spreken van het *Huis van de Gebroken Speer*; de stadskaart en [[07 - Theron Kalies - Meester van het Laatste Bod|Theron Kalies]] van het *Huis van de Gouden Speer*.
-- [ ] **De troonzaal:** de notities plaatsen de audiëntie in de *War Foundry*. In de [[Akros - Scenery Gallery|galerij]] is nr. 14 een gieterij. Het [[The Last Wish/Artefacts/Scenery/Akros/05-Akropolis-of-Iroas.png|Akropolis van Iroas]] (05) of het [[The Last Wish/Artefacts/Scenery/Akros/09-Military-Headquarters.png|Militair Hoofdkwartier]] (09) past mogelijk beter als beeld.
-- [ ] **Cymede en Macar:** oudere notities noemen Macar koning en Cymede kanselier. Dit draaiboek volgt de nieuwe opzet: Anax koning, Cymede koningin.
 - [ ] **Battlemaps:** troonzaal, wachthuis, veilinghuis en de Gouden Lier staan in [[Battlemaps - Sessie 2]]; nog in Atlas VTT te laden.
 
 ---

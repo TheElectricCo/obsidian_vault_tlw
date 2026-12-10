@@ -32,6 +32,7 @@ Vijf geschilderde plattegronden van bovenaf voor [[002 - Akros - Draaiboek|De Le
 
 [[01-Troonzaal.jpg|Oorspronkelijke kaart met raster]]
 
+- **Waar:** de troonzaal in het Militair Hoofdkwartier (kaartpunt 09).
 - **Links:** de bronzen poort, met trappen en twee vuurschotels buiten.
 - **Midden:** de gedekte tafel op de rode loper, tussen twee rijen zuilen. De erehaag staat langs de zuilen.
 - **Rechts:** acht treden naar het podium met de stenen troon. De twee zwarte lijfwachten staan aan weerszijden van de trap, bij de vuurschotels.

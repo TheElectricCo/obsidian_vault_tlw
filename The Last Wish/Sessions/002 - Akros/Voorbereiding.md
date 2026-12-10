@@ -1,8 +1,8 @@
 - Belangrijk:
 	- Duidelijk zijn wanneer:
-		- a) de veiling er is
-		- b) de zangwedstrijd
-		- c) de Iroaanse spelen beginnen
+		- a) de veiling er is — **over 2 dagen**
+		- b) de zangwedstrijd — **over 3 dagen**
+		- c) de Iroaanse spelen beginnen — **over 2 dagen**
 	- battlemap (om te tonen) van het huis van de gebroken speer 
 	- battlemap van de gouden lier
 	- 
