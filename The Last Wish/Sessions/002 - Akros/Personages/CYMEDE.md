@@ -48,7 +48,7 @@ Een vrouw met donker haar en bruine ogen, die iemand aankijkt tot hij zelf de bl
 ### Wat ze weet
 
 - Anax vertelde haar dat de goden hem in zijn dromen een visioen hadden gezonden. Hij vertrok om het bij het orakel te laten verklaren. Dat is maanden geleden.
-- Verkenners die hem vooruit waren gegaan, spraken van een vervallen toren, overgroeid en door water overspoeld: het [[Places of Interest|Oog van Klothys]].
+- Verkenners die hem vooruit waren gegaan, spraken van een vervallen toren, overgroeid en door water overspoeld: het [[The Last Wish/Locations/Altrisos/Places of Interest|Oog van Klothys]].
 - Hij heeft sindsdien niets van zich laten horen.
 
 ### Wat haar drijft
