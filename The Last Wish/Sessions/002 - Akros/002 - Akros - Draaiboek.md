@@ -23,7 +23,7 @@ tags:
 
 ## Verwijzingen
 
-- **Personagebladen:** [[IANTHE|Ianthe]] · [[CYMEDE|Cymede]]
+- **Personagebladen:** [[IANTHE|Ianthe]] · [[CYMEDE|Cymede]] · [[PRAXILLA|Praxilla]] · [[ARGES|Arges de Cycloop]]
 - **Personages:** [[Arowel Starweaver]] · [[Darius Voss]] · [[Dorian Veldt]] · [[Plink Bugmoss (RIB)]]
 - **Persoonlijke draden en veiling:** [[Voorbereiding]]
 - **Battlemaps:** [[Battlemaps - Sessie 2]]
@@ -45,6 +45,8 @@ tags:
 | **Het Orakel** | Verklaart de dromen van Anax; te vinden bij het Oog van Klothys | [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Oracle\|Oracle]] |
 | **Phenax** | Spreekt uit de schaduwen (alleen bij optie 2). Zijn oude naam is **Varyas** | — |
 | **Morcath** | Necromancer op weg naar het godendom; lokte Anax weg en stal zijn lichaam. Niet in beeld deze sessie | [[1ste versie overkoepelend verhaal#Anax en Morcath\|Achtergrond]] |
+| **Praxilla** | Scheidsrechter van de arena; leidt het godsoordeel (alleen bij optie 2) | [[PRAXILLA]] |
+| **Arges** | De Cycloop in de arena, als je voor hem kiest (alleen bij optie 2) | [[ARGES]] |
 
 ---
 

@@ -25,7 +25,7 @@ tags:
 ## Verwijzingen
 
 - **Statblocks:** [[D&D 5E/Base Edition/Monsters/Cyclops|Cyclops]] · [[D&D 5E/Base Edition/Monsters/Hydra|Hydra]] · [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Akroan Hoplite|Akroan Hoplite]]
-- **NPC's:** [[CYMEDE|Cymede]] · [[IANTHE|Ianthe]] · [[15 - Praxilla - De Open Hand|Praxilla]]
+- **Personagebladen:** [[PRAXILLA|Praxilla]] · [[ARGES|Arges de Cycloop]] · [[CYMEDE|Cymede]] · [[IANTHE|Ianthe]]
 - **Sfeerbeeld:** [[The Last Wish/Artefacts/Scenery/Akros/15-Arena.png|15 — De Arena]]
 - **De nacht ervoor:** [[002 - Akros - Draaiboek#Optie 2 — Cymede is niet overtuigd|Phenax in de cel]] · [[Nacht over Akros - Stealth]]
 
@@ -83,7 +83,29 @@ tags:
 
 - Spreuken met een duur uitspreken in de tunnel mag. Praxilla telt dat als ‘wat jullie dragen’.
 - Op de wapenrekken naast de tunnel staan speren, ronde schilden, twee netten en drie kruiken lampolie.
-- Een Intelligence (Nature) of Wisdom (Survival) check **DC 13** op de geur en de sporen bij het beestenhek verraadt wat er wacht: zwavel en rauw vlees en één reusachtige voetafdruk (Cycloop), of moeraslucht en sleepsporen van iets met meer dan één hals (Hydra).
+
+### Raden wat er komt
+
+De groep mag proberen te raden wat er achter het hek staat. Niemand zegt het hun, maar de arena verraadt het aan wie oplet. Geef de eerste rij aanwijzingen gratis; de rest kost een vraag of een worp.
+
+| Hoe | Cycloop | Hydra |
+| --- | --- | --- |
+| **Wat iedereen merkt** in de tunnel | Een dreun, traag en regelmatig, die het zand op de vloer laat verspringen. Eén dreun tegelijk. | Een geluid als natte touwen die over steen worden gesleept, en gesis dat van meer dan één plek komt. |
+| **De geur** bij het beestenhek | Geit, zweet en een oud kampvuur. | Stilstaand water, rottend riet, iets zoets eronder. |
+| **Wat de beestendrijvers dragen** — Wisdom (Perception) **DC 10** | Lange haken en een takel met kettingen zo dik als een pols. Geen toortsen. | Elk een brandende toorts, ook bij daglicht, en emmers pek naast het hek. |
+| **De sporen** in het zand van de tunnel — Wisdom (Survival) **DC 13** | Eén voetafdruk, zo lang als een mens, en de sleepgroef van één ketting. | Een brede baan zonder voetstappen, met aan weerszijden vijf smallere groeven. |
+| **Wat het is** — Intelligence (Nature) **DC 13** op wat ze verzameld hebben | Een reus, alleen, van het soort dat in de bergen geiten hoedt: een cycloop. Slecht zicht op afstand. | Een hydra. Koppen die teruggroeien, tenzij je de wond dichtbrandt. |
+| **De wachters polsen** — Charisma (Persuasion of Deception) **DC 14** | *‘Ze hebben hem een week niet gevoerd. Ik zou niet vooraan willen staan.’* | *‘Vraag je af waarom wij allemaal vuur dragen.’* |
+| **Praxilla** | Zegt niets, maar ontkent een juiste gok niet. Bij *cycloop* tikt haar fiche één keer en houdt het stil. | Bij *hydra* kijkt ze naar het altaar in het midden, en dan weer naar de groep. |
+
+**Wat een juiste gok oplevert**
+
+- De groep mag haar opstelling kiezen voordat het hek opengaat: wie waar staat op het zand, binnen 30 ft van de tunnel.
+- Niemand is verrast, en de groep heeft **advantage op initiative**.
+- Ze weten wat ze van de rekken moeten meenemen: de lampolie en toortsen tegen de Hydra, afstand en de kettingen tegen de Cycloop.
+
+**Een verkeerde gok** kost niets, behalve dat de voorbereiding voor het verkeerde beest was.
+
 
 ---
 
@@ -129,6 +151,8 @@ Kies er één. Voor vier personages van level 5 liggen de grenzen op 2.000 XP (g
 | **Kies dit als** | je een heldhaftige overwinning wilt en nog tijd nodig hebt voor de rest van de sessie | je wilt dat de groep moet nadenken, en dat de arena meespeelt |
 
 ### De Cycloop
+
+*Hij heet Arges. Volledig blad, met wat hij wil en hoe je met hem praat: [[ARGES]].*
 
 > [!quote] Voorlezen
 > Eerst een hand, die zich om de rand van de poort legt. Elke vinger is zo dik als een mannenarm.
@@ -289,5 +313,5 @@ Niemand hoeft te sterven. Praxilla houdt zich aan haar woord.
 
 - [ ] Cycloop of Hydra?
 - [ ] Komt Phenax in de nacht vóór het gevecht, of pas erna?
-- [ ] Wil je dat de groep het monster kan raden vóór het hek opengaat?
-- [ ] Spreekt iemand in de groep Giant?
+- [x] De groep mag proberen te raden wat er komt. Zie [[#Raden wat er komt]].
+- [ ] Spreekt iemand in de groep Giant? Zo niet: [[PRAXILLA|Praxilla]] kan vertalen.
