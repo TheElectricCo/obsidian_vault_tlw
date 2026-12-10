@@ -15,16 +15,16 @@ tags:
 
 > [!abstract] In één oogopslag
 > **Wanneer:** alleen bij [[002 - Akros - Draaiboek#Optie 2 — Cymede is niet overtuigd|optie 2]]. Het gevecht is op **dag 2**, de dag vóór de opening van de Spelen.
-> **Tegenstander:** een **Cycloop** (gemiddeld) of een **Hydra** (zwaar). Kies er één.
+> **Tegenstander:** de Cycloop [[ARGES|Arges]]. CR 6, 2.300 XP: een gemiddeld gevecht voor vier personages van level 5.
 > **Inzet:** winnen is vrijspraak. Iroas heeft gesproken, en Cymede moet hem volgen.
 > **Kaart:** [[Battlemaps - Sessie 2#06 — Arena|06 Arena]].
 
 > [!note] Wat hier nieuw is
-> Van jou: het godsoordeel, de arena, de voorvertoning van de Spelen en de keuze tussen Cycloop en Hydra. Van mij: de volgorde van de dag, de rol van [[15 - Praxilla - De Open Hand|Praxilla]], de voorleesteksten, de kenmerken van de arena en wat er na winst of verlies gebeurt.
+> Van jou: het godsoordeel, de arena, de voorvertoning van de Spelen, de Cycloop, dat Phenax vóór de arena verschijnt en dat de groep mag raden wat er komt. Van mij: de volgorde van de dag, de rol van [[15 - Praxilla - De Open Hand|Praxilla]], de voorleesteksten, de kenmerken van de arena en wat er na winst of verlies gebeurt.
 
 ## Verwijzingen
 
-- **Statblocks:** [[D&D 5E/Base Edition/Monsters/Cyclops|Cyclops]] · [[D&D 5E/Base Edition/Monsters/Hydra|Hydra]] · [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Akroan Hoplite|Akroan Hoplite]]
+- **Statblocks:** [[D&D 5E/Base Edition/Monsters/Cyclops|Cyclops]] · [[D&D 5E/Mythic Oddysseys Of Theros/Monsters/Akroan Hoplite|Akroan Hoplite]]
 - **Personagebladen:** [[PRAXILLA|Praxilla]] · [[ARGES|Arges de Cycloop]] · [[CYMEDE|Cymede]] · [[IANTHE|Ianthe]]
 - **Sfeerbeeld:** [[The Last Wish/Artefacts/Scenery/Akros/15-Arena.png|15 — De Arena]]
 - **De nacht ervoor:** [[002 - Akros - Draaiboek#Optie 2 — Cymede is niet overtuigd|Phenax in de cel]] · [[Nacht over Akros - Stealth]]
@@ -42,7 +42,7 @@ tags:
 | Dag 3 | De veiling en de opening van de Spelen. |
 
 > [!tip] Beide wegen blijven open
-> Wie vlucht, mist de arena en is voortaan een ontsnapte gevangene. Wie blijft, vecht uitgerust (de nacht in de cel telt als long rest) en kan de volgende nacht alsnog op het masker af: de veiling is pas op dag 3. Wil je Phenax bewaren voor later, laat de nacht dan zonder hem voorbijgaan.
+> Wie vlucht, mist de arena en is voortaan een ontsnapte gevangene. Wie blijft, vecht uitgerust (de nacht in de cel telt als long rest) en kan de volgende nacht alsnog op het masker af: de veiling is pas op dag 3.
 
 ---
 
@@ -86,23 +86,23 @@ tags:
 
 ### Raden wat er komt
 
-De groep mag proberen te raden wat er achter het hek staat. Niemand zegt het hun, maar de arena verraadt het aan wie oplet. Geef de eerste rij aanwijzingen gratis; de rest kost een vraag of een worp.
+De groep mag proberen te raden wat er achter het hek staat. Niemand zegt het hun, maar de arena verraadt het aan wie oplet. Noem zelf geen mogelijkheden: laat hen gissen (een hydra, een chimera, een minotaurus) en bevestig alleen wat klopt. Geef de eerste rij aanwijzingen gratis; de rest kost een vraag of een worp.
 
-| Hoe | Cycloop | Hydra |
-| --- | --- | --- |
-| **Wat iedereen merkt** in de tunnel | Een dreun, traag en regelmatig, die het zand op de vloer laat verspringen. Eén dreun tegelijk. | Een geluid als natte touwen die over steen worden gesleept, en gesis dat van meer dan één plek komt. |
-| **De geur** bij het beestenhek | Geit, zweet en een oud kampvuur. | Stilstaand water, rottend riet, iets zoets eronder. |
-| **Wat de beestendrijvers dragen** — Wisdom (Perception) **DC 10** | Lange haken en een takel met kettingen zo dik als een pols. Geen toortsen. | Elk een brandende toorts, ook bij daglicht, en emmers pek naast het hek. |
-| **De sporen** in het zand van de tunnel — Wisdom (Survival) **DC 13** | Eén voetafdruk, zo lang als een mens, en de sleepgroef van één ketting. | Een brede baan zonder voetstappen, met aan weerszijden vijf smallere groeven. |
-| **Wat het is** — Intelligence (Nature) **DC 13** op wat ze verzameld hebben | Een reus, alleen, van het soort dat in de bergen geiten hoedt: een cycloop. Slecht zicht op afstand. | Een hydra. Koppen die teruggroeien, tenzij je de wond dichtbrandt. |
-| **De wachters polsen** — Charisma (Persuasion of Deception) **DC 14** | *‘Ze hebben hem een week niet gevoerd. Ik zou niet vooraan willen staan.’* | *‘Vraag je af waarom wij allemaal vuur dragen.’* |
-| **Praxilla** | Zegt niets, maar ontkent een juiste gok niet. Bij *cycloop* tikt haar fiche één keer en houdt het stil. | Bij *hydra* kijkt ze naar het altaar in het midden, en dan weer naar de groep. |
+| Hoe | Wat ze merken |
+| --- | --- |
+| **Wat iedereen merkt** in de tunnel | Een dreun, traag en regelmatig, die het zand op de vloer laat verspringen. Eén dreun tegelijk. |
+| **De geur** bij het beestenhek | Geit, zweet en een oud kampvuur. |
+| **Wat de beestendrijvers dragen** — Wisdom (Perception) **DC 10** | Lange haken en een takel met kettingen zo dik als een pols. Geen toortsen. |
+| **De sporen** in het zand van de tunnel — Wisdom (Survival) **DC 13** | Eén voetafdruk, zo lang als een mens, en de sleepgroef van één ketting. |
+| **Wat het is** — Intelligence (Nature) **DC 13** op wat ze verzameld hebben | Een reus, alleen, van het soort dat in de bergen geiten hoedt: een cycloop. Slecht zicht op afstand. |
+| **De wachters polsen** — Charisma (Persuasion of Deception) **DC 14** | *‘Ze hebben hem een week niet gevoerd. Ik zou niet vooraan willen staan.’* |
+| **Praxilla** | Zegt niets, maar ontkent een juiste gok niet. Bij *cycloop* tikt haar fiche één keer en houdt het stil. |
 
 **Wat een juiste gok oplevert**
 
 - De groep mag haar opstelling kiezen voordat het hek opengaat: wie waar staat op het zand, binnen 30 ft van de tunnel.
 - Niemand is verrast, en de groep heeft **advantage op initiative**.
-- Ze weten wat ze van de rekken moeten meenemen: de lampolie en toortsen tegen de Hydra, afstand en de kettingen tegen de Cycloop.
+- Ze weten wat helpt: afstand houden (voorbij 30 ft mist hij bijna alles), de kettingen in het zand, en dat een reus te misleiden is.
 
 **Een verkeerde gok** kost niets, behalve dat de voorbereiding voor het verkeerde beest was.
 
@@ -141,14 +141,7 @@ De groep mag proberen te raden wat er achter het hek staat. Niemand zegt het hun
 
 ## 3 · De tegenstander
 
-Kies er één. Voor vier personages van level 5 liggen de grenzen op 2.000 XP (gemiddeld), 3.000 XP (zwaar) en 4.400 XP (dodelijk).
-
-| | Cycloop | Hydra |
-| --- | --- | --- |
-| **Uitdaging** | CR 6 · 2.300 XP · **gemiddeld** | CR 8 · 3.900 XP · **zwaar, tegen dodelijk aan** |
-| **Het gevecht** | Kort en hard: weinig aanvallen, elk een mokerslag | Lang en uitputtend: vijf beten per ronde, en koppen die teruggroeien |
-| **Het raadsel** | Afstand: voorbij 30 ft mist hij bijna alles | Vuur: zonder vuur groeit elke kop dubbel terug |
-| **Kies dit als** | je een heldhaftige overwinning wilt en nog tijd nodig hebt voor de rest van de sessie | je wilt dat de groep moet nadenken, en dat de arena meespeelt |
+De Cycloop: CR 6, 2.300 XP. Voor vier personages van level 5 liggen de grenzen op 2.000 XP (gemiddeld), 3.000 XP (zwaar) en 4.400 XP (dodelijk). Het gevecht is kort en hard: weinig aanvallen, elk een mokerslag van gemiddeld 19 schade.
 
 ### De Cycloop
 
@@ -203,36 +196,6 @@ actions:
 - Hij is dom, niet gek. Onder de 40 hit points kijkt hij naar het hek waar hij uit kwam.
 - **Hij spreekt Giant.** Hij is een gevangene, net als de groep. Wie hem in zijn taal aanspreekt, krijgt antwoord: *hij wil naar huis, naar de bergen.* Zie [[#4 · De uitkomst|de uitkomst]].
 
-### De Hydra
-
-> [!quote] Voorlezen
-> Er komt eerst niets. Alleen de geur: stilstaand water, rottend riet, iets zoets eronder.
->
-> Dan schuift één kop het licht in, laag over het zand, tong proevend. Een tweede, hoger. Een derde en een vierde, die naar elkaar happen om wie voor mag. De vijfde komt als laatste en kijkt niet naar jullie maar naar de tribunes, alsof hij telt.
->
-> Het lijf dat volgt, is zo breed als de poort. De schubben hebben de kleur van oud brons.
->
-> Op de tribunes is het doodstil geworden.
-
-Gebruik de [[D&D 5E/Base Edition/Monsters/Hydra|Hydra]]: AC 15, 172 hit points, vijf koppen, vijf beten per ronde (+8, bereik 10 ft, 1d10 + 5).
-
-**Wat de groep moet ontdekken**
-
-- **25 schade of meer in één beurt** doodt één kop.
-- Aan het eind van haar beurt groeien er **twee** terug voor elke gedode kop, en ze herstelt 10 hit points per nieuwe kop.
-- **Tenzij ze sinds haar vorige beurt vuurschade heeft gekregen.** Dan groeit er niets terug.
-- Elke kop boven de eerste geeft een extra reactie voor opportunity attacks: weglopen is duur.
-
-Laat de eerste teruggroeiende koppen goed zien. Daarna mag een Intelligence (Nature) check **DC 12** de regel van het vuur opleveren, of iemand op de tribune schreeuwt het: *‘Brand ze dicht!’*
-
-**Tactiek**
-
-- Ze verdeelt haar beten over wie binnen bereik staat. Ze heeft geen plan; ze heeft honger.
-- Ze mijdt het altaar niet. Wie haar ertegenaan lokt, heeft zijn vuur.
-
-> [!warning] Te zwaar?
-> Als de groep het niet haalt, begin dan met **vier koppen**, of laat de Hydra vechten met de 20 hit points schade die het vangen haar gekost heeft.
-
 ---
 
 ## 4 · De arena speelt mee
@@ -243,12 +206,12 @@ Laat de eerste teruggroeiende koppen goed zien. Daarna mag een Intelligence (Nat
 
 | Op de kaart | Wat het doet |
 | --- | --- |
-| **Vier gebroken zuilen** | Elk 5 ft breed en 10 ft hoog. Volledige dekking voor wie erachter staat. Beklimmen: Strength (Athletics) **DC 12**. Wie bovenop staat, blijft binnen bereik van beide monsters. |
+| **Vier gebroken zuilen** | Elk 5 ft breed en 10 ft hoog. Volledige dekking voor wie erachter staat. Beklimmen: Strength (Athletics) **DC 12**. Wie bovenop staat, blijft binnen bereik van zijn knots. |
 | **Twee omgevallen zuilstukken** | Halve dekking. Moeilijk terrein om overheen te gaan. |
-| **Het altaar van Iroas** (midden) | Een vuur dat niet dooft. Een wapen of pijl erin steken kost een bonusactie; de volgende treffer doet **1 vuurschade** extra. Tegen de Hydra is dat genoeg. |
+| **Het altaar van Iroas** (midden) | Een vuur dat niet dooft. Een wapen of pijl erin steken kost een bonusactie; de volgende treffer doet **1 vuurschade** extra. |
 | **Zes vuurschotels** langs de wand | Omgooien als actie: 5 ft vierkant brandend zand, **1d6 vuurschade** voor wie erin begint of eindigt, tot het eind van de volgende ronde. |
 | **Drie kruiken lampolie** (bij de rekken) | Werpen als de 2014-regel voor olie: bereik 20 ft, bij een treffer is het doelwit overgoten. Krijgt het daarna vuurschade, dan **5 extra vuurschade**. |
-| **Twee kettingen** met ankerringen | Elk 30 ft, in het zand verankerd. Twee personages kunnen er als actie één strak trekken wanneer het monster eroverheen beweegt: samen Strength (Athletics) tegen de Strength (Athletics) van het monster (Cycloop +6, Hydra +5). Bij winst ligt het **prone**. Eén keer per ketting. |
+| **Twee kettingen** met ankerringen | Elk 30 ft, in het zand verankerd. Twee personages kunnen er als actie één strak trekken wanneer het monster eroverheen beweegt: samen Strength (Athletics) tegen de Strength (Athletics) van het monster (+6). Bij winst ligt hij **prone**. Eén keer per ketting. |
 | **Wapenrekken en netten** | Een net volgens de 2014-regels werkt niet op een Huge wezen. De speren zijn gewoon speren. |
 | **Het beestenhek** | Staat open tijdens het gevecht. Erachter is een gang van 15 ft breed naar de kooien. |
 | **De loge** | 15 ft boven het zand. Cymede, Ianthe en de twee zwarte lijfwachten. |
@@ -311,7 +274,7 @@ Niemand hoeft te sterven. Praxilla houdt zich aan haar woord.
 
 ## Vóór de sessie
 
-- [ ] Cycloop of Hydra?
-- [ ] Komt Phenax in de nacht vóór het gevecht, of pas erna?
+- [x] Het wordt de Cycloop.
+- [x] Phenax verschijnt in de nacht vóór het gevecht.
 - [x] De groep mag proberen te raden wat er komt. Zie [[#Raden wat er komt]].
 - [ ] Spreekt iemand in de groep Giant? Zo niet: [[PRAXILLA|Praxilla]] kan vertalen.

@@ -26,6 +26,8 @@ tags:
 - **Personagebladen:** [[IANTHE|Ianthe]] · [[CYMEDE|Cymede]] · [[PRAXILLA|Praxilla]] · [[ARGES|Arges de Cycloop]]
 - **Personages:** [[Arowel Starweaver]] · [[Darius Voss]] · [[Dorian Veldt]] · [[Plink Bugmoss (RIB)]]
 - **Persoonlijke draden en veiling:** [[Voorbereiding]]
+- **Darius:** [[De Steenlezer - Winkel van Darius]]
+- **Plink:** [[De Nachtmerrie van Plink]]
 - **Battlemaps:** [[Battlemaps - Sessie 2]]
 - **Arena (optie 2):** [[Het Oordeel van Iroas - Arena]]
 - **Stealthmissie (optie 2):** [[Nacht over Akros - Stealth]]
@@ -103,7 +105,7 @@ Bart with a T stapt met de groep naar de Akroaanse wacht aan de voeten van de Ko
 >
 > Mensen kijken. Geen vijandige blikken, geen vriendelijke: de blik van een stad die al maanden geen vreemdeling heeft gezien en zich afvraagt wat het betekent dat er nu vier tegelijk komen.
 >
-> Op een plein rijst een rode zuil op, hoger dan de huizen, bewaakt door twee stenen krijgers. En daarboven, op een eigen terras achter een eigen muur, wappert één banier groter dan alle andere: die van het Huis van de Gebroken Speer.
+> Op een plein rijst een rode zuil op, hoger dan de huizen, bewaakt door twee stenen krijgers. En daarboven, op een eigen terras achter een eigen muur, wappert één banier groter dan alle andere: die van het Huis van de Gouden Speer.
 
 > [!quote] Voorlezen — het gastenverblijf
 > Het gebouw waar Ianthe stilhoudt, is laag en lang, van hetzelfde ivoren steen als de rest, zonder één versiering. Een deur. Een gang met een fakkel. Vier kamers op een rij.
@@ -231,7 +233,7 @@ flowchart TD
     B --> D[Spoor naar het orakel]
     D --> E[Oog van Klothys]
     C --> F[Nacht in de cel: Phenax spreekt]
-    F -->|blijven| G[Dag 2: de arena, Cycloop of Hydra]
+    F -->|blijven| G[Dag 2: de arena, de Cycloop]
     F -->|vluchten| H[Nacht over Akros: stealth en heist]
     G -->|winst| D
     G -->|verlies| H
@@ -265,7 +267,7 @@ Ze gelooft dat deze groep haar kan helpen, en geeft hun wat haar eigen mensen ni
 
 ### Optie 2 — Cymede is niet overtuigd
 
-Ze laat de goden beslissen. De groep moet morgen in de arena vechten tegen een Cycloop of een Hydra, als voorvertoning van de Iroaanse Spelen. De volledige uitwerking staat in **[[Het Oordeel van Iroas - Arena]]**.
+Ze laat de goden beslissen. De groep moet morgen in de arena vechten tegen een Cycloop, als voorvertoning van de Iroaanse Spelen. De volledige uitwerking staat in **[[Het Oordeel van Iroas - Arena]]**.
 
 > [!quote] Voorlezen — het vonnis
 > Cymede luistert tot het laatste woord. Dan kijkt ze niet meer naar jullie, maar naar de lege troon achter haar.
@@ -386,7 +388,6 @@ De dag van aankomst is dag 1.
 
 ## Nog te beslissen vóór de sessie
 
-- [ ] **Naam van het veilinghuis:** de handgeschreven notities spreken van het *Huis van de Gebroken Speer*; de stadskaart en [[07 - Theron Kalies - Meester van het Laatste Bod|Theron Kalies]] van het *Huis van de Gouden Speer*.
 - [ ] **Battlemaps:** troonzaal, wachthuis, veilinghuis en de Gouden Lier staan in [[Battlemaps - Sessie 2]]; nog in Atlas VTT te laden.
 
 ---
