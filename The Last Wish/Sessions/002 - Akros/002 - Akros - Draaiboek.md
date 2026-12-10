@@ -26,6 +26,7 @@ tags:
 - **Personages:** [[Arowel Starweaver]] · [[Darius Voss]] · [[Dorian Veldt]] · [[Plink Bugmoss (RIB)]]
 - **Persoonlijke draden en veiling:** [[Voorbereiding]]
 - **Battlemaps:** [[Battlemaps - Sessie 2]]
+- **Stealthmissie (optie 2):** [[Nacht over Akros - Stealth]]
 - **Vorige sessie:** [[001 - Phanarax Brug]]
 - **Stad:** [[The Last Wish/Artefacts/Maps/Akros.png|Stadskaart]] · [[Akros - Scenery Gallery]] · [[Akros - NPC-overzicht]]
 - **Achtergrond:** [[1ste versie overkoepelend verhaal]] · [[Dodenmaskers van Theros]]
@@ -84,14 +85,39 @@ Bart with a T stapt met de groep naar de Akroaanse wacht aan de voeten van de Ko
 
 ## 2 · Het gastenverblijf
 
-*Beschrijf de weg door de stad: van de Kolossus door de Benedenpoort, omhoog langs de terrassen.*
+> [!quote] Voorlezen — de Benedenpoort
+> Achter de Kolossus vernauwt de weg zich tussen twee vierkante torens. Onder het poortgewelf krijgt elke voetstap een tweede, hollere klank, en de wind die jullie de hele brug over heeft achtervolgd, blijft buiten staan als een hond die niet naar binnen mag.
+>
+> Dan opent Akros zich.
+>
+> De stad ligt niet op de berg; ze ís de berg. Terras boven terras klimt ze omhoog, wit steen en rode daken, cipressen als donkere speren ertussen. Helemaal boven, tegen de hemel, vangt een tempel het laatste licht.
 
-> [!quote] Voorlezen
-> Ianthe leidt jullie door straten van witte steen, waar de hamers van smeden het ritme slaan en kinderen met houten speren een schildmuur nadoen. Akros klimt boven jullie de berg op, terras na terras. Hoog boven de daken wappert één banier groter dan alle andere: die van het Huis van de Gebroken Speer.
+> [!quote] Voorlezen — door de stad
+> Ianthe loopt voorop en kijkt niet om. Dat hoeft ze niet: de straat wijkt voor haar.
 >
-> De vertrekken waar ze jullie achterlaat zijn spartaans en schoon. Een bed. Een kan water. Een raam, met tralies.
+> Het is een stad die naar werk ruikt. Naar heet metaal en natgespoten stof, naar leer, naar brood dat ergens voor honderden tegelijk wordt gebakken. Hamers slaan de maat. Op een binnenplaats keert een rij rekruten op één bevel, en het geluid van veertig schilden die tegelijk draaien is als één enkele deur die dichtslaat. In een steeg doen kinderen met houten speren een schildmuur na. De kleinste staat vooraan.
 >
-> Buiten nemen twee wachters hun plaats in aan weerszijden van de deur.
+> Mensen kijken. Geen vijandige blikken, geen vriendelijke: de blik van een stad die al maanden geen vreemdeling heeft gezien en zich afvraagt wat het betekent dat er nu vier tegelijk komen.
+>
+> Op een plein rijst een rode zuil op, hoger dan de huizen, bewaakt door twee stenen krijgers. En daarboven, op een eigen terras achter een eigen muur, wappert één banier groter dan alle andere: die van het Huis van de Gebroken Speer.
+
+> [!quote] Voorlezen — het gastenverblijf
+> Het gebouw waar Ianthe stilhoudt, is laag en lang, van hetzelfde ivoren steen als de rest, zonder één versiering. Een deur. Een gang met een fakkel. Vier kamers op een rij.
+>
+> Ze zijn schoon, en dat is het vriendelijkste wat ervan te zeggen valt. Een bed met een strak getrokken deken. Een tafel met een kan water die zo koud is dat de klei ervan zweet. Een raam dat uitkijkt op een binnenhof met een put en een cipres.
+>
+> In het raam zitten tralies.
+>
+> **‘Rust,’** zegt Ianthe. **‘Eet. Ik kom jullie halen.’**
+>
+> Buiten nemen twee wachters hun plaats in, aan weerszijden van de deur. Ze zetten hun speren neer met het geluid van mannen die van plan zijn te blijven staan.
+
+**Het uur wachten.** Laat de tijd voelbaar worden met een paar kleine dingen, tussen de gesprekken van de groep door:
+
+- Een jonge soldaat brengt brood, olijven, harde kaas en een kom linzen. Hij zet het neer, kijkt naar hun wapens, en gaat zonder een woord.
+- Door het raam: het binnenhof, de put, en verderop het ritme van een exercitie die maar niet ophoudt.
+- Voetstappen op de gang die stilhouden voor een deur, en dan weer doorlopen.
+- Ergens in de stad slaat een bronzen bekken het uur.
 
 - De twee wachters laten niemand naar buiten tot Ianthe terug is. Ze zijn beleefd en onverzettelijk: *‘De aanvoerder komt u halen.’*
 - Er komt eten en drinken. Niemand komt een vraag beantwoorden.
@@ -105,15 +131,26 @@ Na een uur keert Ianthe terug. Ze zegt alleen: **‘Kom mee.’**
 ## 3 · De troonzaal
 
 > [!quote] Voorlezen — de nadering
-> Het gebouw waar Ianthe jullie heen brengt, is van donker marmer, zwaar en somber tussen al het wit van de stad. Stenen hoplieten flankeren de trappen, elk met een vuurschotel aan zijn voeten. Boven de ingang lopen kantelen, en tussen de kantelen staan wachters die jullie nakijken. Praal en vesting zijn hier één ding geworden.
+> Het licht is verschoven terwijl jullie wachtten. Ianthe leidt jullie omhoog, trap na trap, tot de huizen ophouden en er nog maar één gebouw over is.
 >
-> Achter de grote poort opent zich een zaal die een leger zou kunnen bergen. Banieren hangen van de balken tot bijna op de vloer van gepolijst marmer. In het midden staat een gedekte tafel, beladen met fruit, haas, vis en vlees. Niemand zit eraan.
+> Het is van donker marmer, zwaar en somber tussen al het wit van de stad, alsof iemand een stuk van de nacht heeft uitgehouwen en hier heeft neergezet. Stenen hoplieten flankeren de trappen, tweemaal manshoog, elk met een vuurschotel aan zijn voeten; de vlammen geven hun gezichten een uitdrukking die ze overdag niet hebben. Boven de ingang lopen kantelen. Tussen de kantelen staan wachters, die jullie nakijken zonder hun hoofd te bewegen.
 >
-> Langs de volle lengte van de zaal staat een erehaag van soldaten, schild aan schild, tot aan de trap aan het uiteinde. Aan weerszijden van die trap staan twee krijgers in zware, zwarte uitrusting. Boven aan de trap staat een stenen troon.
+> Praal en vesting zijn hier één ding geworden. Dit is een huis dat gebouwd is om bewonderd te worden, en om belegerd te kunnen worden door wie het bewondert.
+
+> [!quote] Voorlezen — de zaal
+> De bronzen deuren gaan open zonder dat iemand ze aanraakt.
+>
+> Daarachter ligt een zaal die een leger zou kunnen bergen, en het lijkt alsof ze dat ook doet. Langs de volle lengte staat een erehaag van soldaten, schild aan schild, speer aan speer, roerloos tussen twee rijen zuilen zo dik dat drie mannen ze niet zouden omvatten. Banieren hangen van de balken tot bijna op de vloer. De vloer zelf is van gepolijst marmer, en zo glad dat de vuurschotels er een tweede keer in branden, ondersteboven.
+>
+> Jullie eigen voetstappen zijn het enige geluid.
+>
+> Halverwege staat een gedekte tafel op een rode loper. Fruit, opgestapeld als een offer. Een geroosterde haas. Vis op een bed van zout. Vlees waar de damp nog van afslaat. Er staan geen stoelen bij, en niemand heeft ervan gegeten.
+>
+> Aan het uiteinde rijst een trap op, breed als de zaal toelaat. Aan weerszijden staan twee krijgers in zware, zwarte uitrusting, hun gezichten weg achter hun helmen. Boven aan de trap staat een troon, uit één blok steen gehouwen, zonder kussen en zonder goud.
 >
 > De troon is leeg.
 >
-> Ianthe leidt jullie tot aan de eerste trede.
+> Ianthe leidt jullie tot aan de eerste trede en doet een stap opzij.
 >
 > **‘Kniel, en kijk naar beneden.’**
 
@@ -127,11 +164,19 @@ Na een uur keert Ianthe terug. Ze zegt alleen: **‘Kom mee.’**
 >
 > **‘Zo. Jullie zijn de vermeende helden die gezonden zijn uit naam van Anax. Mijn man.’**
 >
-> De voetstappen gaan langs jullie heen, één voor één, en houden stil.
+> De stem is laag en zonder haast, de stem van iemand die gewend is dat een zaal wacht tot ze is uitgesproken.
+>
+> De voetstappen gaan langs jullie heen, één voor één. Jullie zien alleen de zoom van een donker gewaad, de punt van een speer die als staf wordt gebruikt, en het marmer waarin een gestalte zich spiegelt. Er komt een geur mee: regen op hete steen, de lucht vlak voor onweer.
+>
+> De voetstappen houden stil.
 
 Cymede kiest **[[Dorian Veldt|Dorian]]** uit. Ze legt haar hand onder zijn kin en duwt die omhoog, zodat hij opkijkt in het gezicht van een vrouw met donker haar en bruine ogen.
 
-> [!quote] Voorlezen
+> [!quote] Voorlezen — voor Dorian
+> De hand onder je kin is koel en verrassend sterk. Ze tilt je gezicht op, en voor het eerst zie je wie er gesproken heeft.
+>
+> Een vrouw met donker haar, strak naar achteren gebonden, en bruine ogen die niet knipperen. Geen kroon. Geen juwelen, op een bronzen band om elke pols na. Ze is niet oud, maar er ligt een vermoeidheid om haar mond die niets met slaap te maken heeft. Ze kijkt je aan zoals een smid naar een kling kijkt: niet of ze mooi is, maar waar ze zal breken.
+>
 > **‘Vertel me: waarom heeft mijn man jullie naar Akros gestuurd?’**
 
 > [!example] Rollenspel — het hart van de sessie
@@ -177,7 +222,7 @@ flowchart TD
     D --> E[Oog van Klothys]
     C --> F[Nacht in de cel: de schaduwen]
     F --> G[Phenax eist het masker van Varyas]
-    G --> H[Stealth door de stad en heist op de veiling]
+    G --> H[Nacht over Akros: stealth en heist]
 ```
 
 ### Optie 1 — Cymede is overtuigd
@@ -189,32 +234,86 @@ Ze gelooft dat deze groep haar kan helpen, en geeft hun wat haar eigen mensen ni
 - **Bestemming:** het **[[The Last Wish/Locations/Altrisos/Places of Interest|Oog van Klothys]]**.
 
 > [!quote] Voorlezen
-> **‘Mijn verkenners kwamen terug met een verhaal over een toren. Vervallen, zeiden ze. Overwoekerd door groen en half verzwolgen door water. Verder dan dat zijn ze niet gekomen. Vind het orakel. Vind uit wat mijn man daar hoorde.’**
+> Cymede zwijgt lang. Dan maakt ze een klein gebaar met twee vingers, en de erehaag keert zich als één man om en marcheert de zaal uit. De deuren vallen dicht. Alleen Ianthe en de twee zwarte krijgers blijven.
+>
+> Zonder haar soldaten is de zaal groter, en zij kleiner.
+>
+> **‘Mijn man droomde,’** zegt ze. **‘Elke nacht hetzelfde, en elke ochtend zei hij er minder over. Op de laatste dag zei hij alleen dat de goden hem iets hadden laten zien, en dat het orakel hem moest vertellen wat. Hij nam twaalf man mee. Hij zei dat hij voor de volle maan terug zou zijn.’**
+>
+> **‘Dat is vier manen geleden.’**
+>
+> **‘Mijn verkenners kwamen terug met een verhaal over een toren. Vervallen, zeiden ze. Overwoekerd door groen en half verzwolgen door water. Verder dan dat zijn ze niet gekomen, of durfden ze niet te komen. Men noemt de plek het Oog van Klothys.’**
+>
+> Ze staat op van de troon.
+>
+> **‘Vind het orakel. Vind uit wat mijn man daar hoorde. En als jullie hem vinden: zeg hem dat zijn stad nog staat. Voorlopig.’**
+
+> [!note] Nieuw in deze tekst
+> De twaalf man, de volle maan en ‘vier manen’ zijn invulling voor de voorleestekst. Je notities zeggen alleen: *maanden geleden*. Pas aan naar je kalender.
 
 ### Optie 2 — Cymede is niet overtuigd
 
 Ze laat de groep opsluiten.
 
+> [!quote] Voorlezen — het vonnis
+> Cymede luistert tot het laatste woord. Dan kijkt ze niet meer naar jullie, maar naar Ianthe.
+>
+> **‘Ze liegen, of ze zijn voorgelogen. Ik weet nog niet welke van de twee, en ik heb vannacht geen tijd om het te leren.’**
+>
+> Ze draait zich om en begint de trap te beklimmen.
+>
+> **‘Sluit ze op. Geef ze te eten. Morgen vraag ik het opnieuw, en dan vraag ik het anders.’**
+
+De groep gaat terug naar het wachthuis. De deuren gaan nu op slot, en de wapens blijven achter in de voorraadkamer.
+
 > [!quote] Voorlezen — de nacht
-> De fakkel op de gang brandt laag. Voor de tralies staan twee bewakers, en achter hen, op de muur, hun schaduwen.
+> De stad wordt stil op de manier van een legerkamp: niet omdat iedereen slaapt, maar omdat het bevolen is.
+>
+> Door de tralies valt maanlicht in een smalle baan op de vloer. Op de gang brandt de fakkel laag. Voor de deur staan twee bewakers, en achter hen, lang uitgerekt over de muur, hun schaduwen.
 >
 > Eén van die schaduwen beweegt terwijl de man stilstaat.
 >
-> Ze maakt zich los van de steen. De andere volgt. Geen kreet, geen gekletter: twee doffe slagen, en de bewakers liggen op de grond, geveld door hun eigen schim.
+> Eerst een hand, die zich van de steen optilt zoals je een hand uit water tilt. Dan een schouder. Dan staat ze los van de muur, een gestalte zonder gezicht en zonder dikte, precies zo groot als de man van wie ze is. De tweede volgt.
+>
+> Er is geen kreet. Geen gekletter van brons. Twee doffe slagen, vlak na elkaar, en de bewakers zakken langs de muur naar de vloer, geveld door hun eigen schim.
+>
+> De fakkel krimpt tot een gloeiende punt. Het maanlicht op de vloer wordt dunner, alsof iemand het opdrinkt.
 >
 > Dan spreekt het donker zelf.
 
-**Wat Phenax zegt** (vanuit de schaduwen, nooit zichtbaar):
+> [!quote] Voorlezen — de stem
+> **‘Stil maar. Ze slapen alleen. Ik heb een hekel aan verspilling.’**
+>
+> De stem komt van nergens en van overal: uit de hoek achter het bed, van onder de deur, uit de plooi van een mantel. Ze klinkt geamuseerd, en heel moe.
+>
+> **‘Jullie zijn een eind gekomen. Een brug over, een poort door, en binnen één dag in een cel. Ik had op twee dagen gerekend.’**
+>
+> **‘Luister, want ik zeg het één keer. Ik ben bestolen. Verraden, door iemand die ik zelf de weg heb gewezen. Wat men mij heeft afgenomen, is een gezicht. Een oud gezicht, van goud. In deze stad noemen ze het het masker van Varyas, en ze zijn van plan het te verkopen aan wie het meeste biedt.’**
+>
+> **‘Zonder dat masker sterf ik. Dat zou jullie koud kunnen laten. Maar bedenk wie jullie hierheen heeft gebracht, en waarom, en wat er van jullie wordt als ik er niet meer ben om de deur open te houden.’**
+>
+> Het slot van de celdeur draait, langzaam, zonder sleutel.
+>
+> **‘Haal het. Breng het mij. De nacht is van jullie, tot hij op is.’**
+>
+> De fakkel vlamt weer op. De schaduwen liggen waar schaduwen horen te liggen.
+
+**Wat Phenax zegt**, in het kort (vanuit de schaduwen, nooit zichtbaar):
 
 - Hij is **verraden**.
 - Zijn **onsterfelijkheid is gestolen**: het **masker van Varyas**.
 - Hij draagt de groep op het masker in handen te krijgen en het hem terug te bezorgen.
 
+> [!note] Nieuw in deze tekst
+> De woorden van Cymede en Phenax zijn uitgeschreven op basis van je drie punten. Dat Phenax de groep naar Akros heeft gelokt, komt uit [[1ste versie overkoepelend verhaal]]; hij zegt het hier niet met zoveel woorden. Schrap de zin over ‘wie jullie hierheen heeft gebracht’ als je dat nog verborgen wilt houden.
+
 > [!secret] Voor de DM
 > Phenax’ oude naam is **Varyas**. Het masker is het zijne. Zie [[Dodenmaskers van Theros]] en [[1ste versie overkoepelend verhaal]].
 > [[Plink Bugmoss (RIB)|Plink]] herkent het masker zodra hij het ziet (zie [[Voorbereiding]]).
 
-**Vervolg:** de celdeur staat open. De groep moet ongezien door de stad (stealth) en het masker bemachtigen op de veiling (heist). Zie *Darius & de veiling* in [[Voorbereiding]] en [[07 - Theron Kalies - Meester van het Laatste Bod|Theron Kalies]].
+**Phenax spreekt een tweede keer** zodra de groep het masker in handen heeft, in de kluis van het veilinghuis. Die toespraak staat in [[Nacht over Akros - Stealth#Phenax spreekt]].
+
+**Vervolg:** de celdeur staat open. De groep moet ongezien door de stad en het masker bemachtigen in het veilinghuis. De volledige uitwerking staat in **[[Nacht over Akros - Stealth]]**: de Onrust-teller, vier etappes, de patrouilles op de kaart en de kluis. Zie ook *Darius & de veiling* in [[Voorbereiding]] en [[07 - Theron Kalies - Meester van het Laatste Bod|Theron Kalies]].
 
 ---
 

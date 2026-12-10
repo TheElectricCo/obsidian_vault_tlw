@@ -9,7 +9,7 @@ tags:
 
 # Battlemaps — Sessie 2
 
-Vier geschilderde plattegronden van bovenaf voor [[002 - Akros - Draaiboek|De Lege Troon]]. Bij elke kaart staat een sfeerbeeld om aan de spelers te tonen.
+Vijf geschilderde plattegronden van bovenaf voor [[002 - Akros - Draaiboek|De Lege Troon]]. Bij elke kaart staat een sfeerbeeld om aan de spelers te tonen.
 
 > [!info] Raster
 > Zet voor de geschilderde kaarten het raster in Atlas VTT op **70 px per vak (5 ft)**. De geschilderde kaarten hebben dezelfde afmetingen als de oorspronkelijke schetsen. Enkele contouren wijken licht af. De oorspronkelijke schetsen hebben een ingebakken raster.
@@ -18,15 +18,19 @@ Vier geschilderde plattegronden van bovenaf voor [[002 - Akros - Draaiboek|De Le
 | --- | --- | --- | --- | --- |
 | 01 — Troonzaal | 2800 × 1540 | 40 × 22 | Vuurschotels | [[002 - Akros - Draaiboek#3 · De troonzaal\|De audiëntie]] |
 | 02 — Wachthuis | 2240 × 1540 | 32 × 22 | Nacht | [[002 - Akros - Draaiboek#2 · Het gastenverblijf\|Het gastenverblijf]] en de nacht in de cel |
-| 03 — Veilinghuis | 2800 × 1820 | 40 × 26 | Nacht | De heist en de kamer van het masker ([[Voorbereiding]]) |
+| 03 — Veilinghuis | 2800 × 1820 | 40 × 26 | Nacht | De heist en de kluis met het masker ([[Nacht over Akros - Stealth#Etappe 4 · Het veilinghuis\|Nacht over Akros]]) |
 | 04 — Huis van de Gouden Lier | 2520 × 1960 | 36 × 28 | Dag | De zangwedstrijd ([[Voorbereiding]]) |
 | 05 — Nachtelijke straten | 2800 × 1960 | 40 × 28 | Nacht | [[Nacht over Akros - Stealth#Etappe 3 · De straten onder het terras\|De stealthmissie]] |
 
 ## 01 — Troonzaal
 
+> [!example]+ Sfeerbeeld · De lege troon bij binnenkomst
+>
+> ![[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-01-Troonzaal-Sfeer.png|De lege troon bij binnenkomst]]
+
 ![[01-Troonzaal-Geschilderd.jpg]]
 
-[[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-01-Troonzaal-Sfeer.png|Sfeerbeeld · De lege troon bij binnenkomst]] · [[01-Troonzaal.jpg|Oorspronkelijke kaart met raster]]
+[[01-Troonzaal.jpg|Oorspronkelijke kaart met raster]]
 
 - **Links:** de bronzen poort, met trappen en twee vuurschotels buiten.
 - **Midden:** de gedekte tafel op de rode loper, tussen twee rijen zuilen. De erehaag staat langs de zuilen.
@@ -35,9 +39,13 @@ Vier geschilderde plattegronden van bovenaf voor [[002 - Akros - Draaiboek|De Le
 
 ## 02 — Wachthuis
 
+> [!example]+ Sfeerbeeld · Het gastenvertrek bij maanlicht
+>
+> ![[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-02-Wachthuis-Sfeer.png|Het gastenvertrek bij maanlicht]]
+
 ![[02-Wachthuis-Geschilderd.jpg]]
 
-[[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-02-Wachthuis-Sfeer.png|Sfeerbeeld · Het gastenvertrek bij maanlicht]] · [[02-Wachthuis.jpg|Oorspronkelijke kaart met raster]]
+[[02-Wachthuis.jpg|Oorspronkelijke kaart met raster]]
 
 - **Boven:** vier spartaanse kamers met bed, tafel met waterkan en een raam met tralies.
 - **Midden:** de gang met twee fakkels.
@@ -47,22 +55,30 @@ Vier geschilderde plattegronden van bovenaf voor [[002 - Akros - Draaiboek|De Le
 
 ## 03 — Veilinghuis
 
+> [!example]+ Sfeerbeeld · De openbare veilingzaal
+>
+> ![[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-03-Veilinghuis-Sfeer.png|De openbare veilingzaal]]
+
 ![[03-Veilinghuis-Geschilderd.jpg]]
 
-[[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-03-Veilinghuis-Sfeer.png|Sfeerbeeld · De openbare veilingzaal]] · [[03-Veilinghuis.jpg|Oorspronkelijke kaart met raster]]
+[[03-Veilinghuis.jpg|Oorspronkelijke kaart met raster]]
 
 - **Links:** de zuilengang en de vergulde hoofddeur.
 - **Grote zaal:** banken aan weerszijden van de loper, met het podium en de toontafels.
 - **Dienstgang:** de smalle gang achter de zaal, met de **zij-ingang** onderaan aan de steeg.
-- **Rechtsboven:** de kale, donkere kluis met één sokkel in het maanlicht.
+- **Rechtsboven:** de kale, donkere kluis. Op de sokkel in het maanlicht ligt het masker van Varyas; de kaart toont alleen de houder.
 - **Rechts midden:** het kantoor met schrijftafel, rollenrek en geldkist.
 - **Rechtsonder:** de opslag met kisten, amforen en ingepakte beelden.
 
 ## 04 — Huis van de Gouden Lier
 
+> [!example]+ Sfeerbeeld · Het openluchttheater vóór de zangwedstrijd
+>
+> ![[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-04-Huis-van-de-Gouden-Lier-Sfeer.png|Het openluchttheater vóór de zangwedstrijd]]
+
 ![[04-Huis-van-de-Gouden-Lier-Geschilderd.jpg]]
 
-[[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-04-Huis-van-de-Gouden-Lier-Sfeer.png|Sfeerbeeld · Het openluchttheater vóór de zangwedstrijd]] · [[04-Huis-van-de-Gouden-Lier.jpg|Oorspronkelijke kaart met raster]]
+[[04-Huis-van-de-Gouden-Lier.jpg|Oorspronkelijke kaart met raster]]
 
 - **Boven:** het achtergebouw met repetitieruimte, kleedkamer en kantoor.
 - **Daaronder:** het houten toneel.
@@ -72,11 +88,15 @@ Vier geschilderde plattegronden van bovenaf voor [[002 - Akros - Draaiboek|De Le
 
 ## 05 — Nachtelijke straten
 
-![[05-Nachtelijke-straten.jpg]]
+> [!example]+ Sfeerbeeld · Het Fonteinplein bij maanlicht
+>
+> ![[The Last Wish/Artefacts/Scenery/Akros/Sessie-02-05-Nachtelijke-straten-Sfeer.png|Het Fonteinplein bij maanlicht]]
 
-[[05-Nachtelijke-straten-DM.jpg|DM-versie met patrouilles en plekken A–H]]
+![[05-Nachtelijke-straten-Geschilderd.jpg]]
 
-Getekende kaart met ingebakken raster; er is nog geen geschilderde versie. Daken zijn beklimbaar en tellen als terrein.
+[[05-Nachtelijke-straten.jpg|Oorspronkelijke kaart met raster]] · [[05-Nachtelijke-straten-DM.jpg|DM-versie met patrouilles en plekken A–H]]
+
+Daken zijn beklimbaar en tellen als terrein.
 
 - **Boven:** de terrasmuur van het veilinghuis, met links de hoofdtrap en rechts van het midden de diensttrap naar de steegpoort.
 - **Bovenstraat:** breed en verlicht, met een wachtpost onder een rood afdak.
@@ -115,7 +135,7 @@ A guardhouse with guest cells. Night scene: cool blue moonlight outdoors, small 
 ### 03 — Veilinghuis
 
 ```text
-A wealthy auction house with gilded bronze details. Night scene, lit by a few oil lamps indoors and cool moonlight. On the left, a colonnaded entrance portico with wide steps and tall gilded bronze double doors. These open into the main auction hall, the largest room: rows of cushioned benches on both sides of a central burgundy runner face a raised wooden podium with a lectern and two display tables covered in white linen. Behind the hall, on the right half of the building, a narrow service corridor connects three back rooms: in the top right corner a bare dark windowless vault with a heavy iron-bound door and nothing inside except one stone pedestal in the exact centre, holding an empty bronze stand, lit by a single shaft of pale moonlight from a small roof opening; below it a cataloguing office with a desk, scroll shelves and a strongbox; below that a storage room packed with crates, wrapped statues and amphorae. A narrow side entrance in the bottom wall leads from an alley directly into the service corridor. A walled terrace with paving stones and cypress trees surrounds the building.
+A wealthy auction house with gilded bronze details. Night scene, lit by a few oil lamps indoors and cool moonlight. On the left, a colonnaded entrance portico with wide steps and tall gilded bronze double doors. These open into the main auction hall, the largest room: rows of cushioned benches on both sides of a central burgundy runner face a raised wooden podium with a lectern and two display tables covered in white linen. Behind the hall, on the right half of the building, a narrow service corridor connects three back rooms: in the top right corner a bare dark windowless vault with a heavy iron-bound door and nothing inside except one stone pedestal in the exact centre, holding a bronze stand with a plain golden funerary mask, lit by a single shaft of pale moonlight from a small roof opening; below it a cataloguing office with a desk, scroll shelves and a strongbox; below that a storage room packed with crates, wrapped statues and amphorae. A narrow side entrance in the bottom wall leads from an alley directly into the service corridor. A walled terrace with paving stones and cypress trees surrounds the building.
 ```
 
 ### 04 — Huis van de Gouden Lier
@@ -156,6 +176,12 @@ A music hall and singing-contest venue. Warm amber afternoon light. The centre o
 > ```text
 > Huis van de Gouden Lier, landscape 9:7, warm Mediterranean late afternoon. Preserve the layout and framing: three backstage rooms along the top (rehearsal room on the left with instruments, central dressing room with fabrics, and office at right), wide rectangular wooden stage immediately below with two steps at the front, then the round orchestra floor with a flat golden lyre on Aegean blue mosaic as its centerpiece. Keep the open semicircular sweep of six pale stone seating tiers and the three original radial aisles. Near the front of the seating preserve the jury table and exactly five chairs. Preserve the southern colonnaded entry and four planted corners with their olive trees. Enrich the existing stage with real wood grain, the floor with hand-set classical tesserae and a restrained inlaid border, the gardens with silvery olive foliage and earth, the stone edges with wear and crisp sunlit relief. Use long soft shadows and warm terracotta accents, keeping the orchestra, stage, aisles and thresholds clear.
 > ```
+>
+> **05 — Nachtelijke straten**
+>
+> ```text
+> Nachtelijke straten, landscape 10:7. This outdoor map is an exception to roofs off: preserve EVERY existing terracotta roof, ridge, rectangular rooftop feature, and footprint exactly because roofs are traversable terrain. Keep the five buildings along the top row, two on each side of the central fountain square and five along the bottom row. Along the top is the long auction-house terrace wall with cypresses above it, one wide set of stairs near the left end with two braziers, and one narrow service stair with a dark gate just right of center. The top street is wide and lit and has its little red awning guard post in its original place. The alleys between buildings and the narrow east-west laundry lane with laundry lines stay continuous and keep their original widths. The center has one circular stone fountain and three striped stalls in their original places. The tavern immediately west of the square has warm windows and a cart south of it. Preserve all original cover props and the lower street with its well and the city wall along the bottom. Enhance clay roof tiles, cool blue night-lit paving, pale worn stone, thin trailing fabric, watery reflections and distinct amber pools of light. Cast shadows should make roofs and paths distinct without obscuring any playable space.
+> ```
 
 > [!note]- Gebruikte prompts voor de sfeerbeelden
 > De ingebouwde beeldgenerator kreeg per beeld de plattegrond, Theros-referenties en de gedeelde prompt gevolgd door de locatieprompt. Voor het veilinghuis en de Gouden Lier diende de bestaande buitenillustratie ook als referentie.
@@ -190,6 +216,12 @@ A music hall and singing-contest venue. Warm amber afternoon light. The centre o
 > The open-air theatre of the Golden Lyre before its singing contest. The viewpoint is at eye level from one side of the circular performance floor, with a lightly angled view that shows the near arc of the golden-lyre-on-Aegean-blue inlaid mosaic and the curved ivory limestone seating wrapping around it. Keep the mosaic flat in the pavement and coherent in perspective. A low wooden stage and classical backstage facade opposite the seating, burgundy cloth, and a long jury table with five empty stools near the front row. Silvery olive trees by the colonnade, hazy Akroan upper terraces visible beyond the venue. Warm afternoon sun brushes the step edges, the blue mosaic, and the empty places for judges. A quiet anticipation before the audience arrives. No spectators, performers or contestants.
 > ```
 >
+> **Nachtelijke straten**
+>
+> ```text
+> Nachtelijke straten, eye-level from an opening in the narrow laundry lane, looking up over a corner of the Fonteinplein and toward the auction house terrace in mountainous Akros. White limestone homes stand close on either side under warm terracotta tile roofs, laundry hangs still across the alley, and the open tavern door throws an amber light near the parked cart. In the midground see a round stone fountain with moonlit ripples and the closed market stalls with faded crimson, blue and ochre linen awnings. Higher up beyond the roofline, pale limestone retaining walls, tall cypresses, and a quiet gilded classical facade rise into a deep blue night. The place should feel inhabited but briefly still. Show the neighborhood by moon and oil light, with shadow detail and no figures required. No tactical markings, watchers, visible service door or indications of a route.
+> ```
+>
 > **Aanpassing aan de veilingzaal**
 >
 > ```text
@@ -203,6 +235,8 @@ A music hall and singing-contest venue. Warm amber afternoon light. The centre o
 > ```
 
 ### 05 — Nachtelijke straten
+
+Laat bij deze kaart *roofs removed* weg uit de gedeelde stijlprompt: de daken horen erop.
 
 ```text
 A hillside neighbourhood at night, seen strictly from above with roofs ON: buildings appear as terracotta tiled roofs with ridge lines, some with small open inner courtyards. Night scene: cool blue moonlight, small pools of warm orange light around bronze fire bowls, deep shadows in the alleys. Along the top edge runs a high retaining wall with a paved terrace and cypress trees above it; on the left a wide monumental staircase with a fire bowl on each side climbs to the terrace, and right of centre a narrow service stair climbs to a small wooden gate in the wall. Below the wall runs a broad cobbled upper street with four fire bowls, a small guard post under a red awning and a statue on a plinth. Below that, three rows of houses separated by cobbled streets and very narrow alleys. In the centre of the middle row, instead of a house, a small paved square with a round stone fountain, three market stalls with striped awnings and a stack of crates. Left of the square, a tavern with warm light spilling from its door and windows and a cart parked outside. A narrow lane above the square is crossed by laundry lines hung from roof to roof. Crates and amphorae are stacked against walls in several alleys. Along the bottom edge runs a broad lower street with a well, bordered by the city wall.

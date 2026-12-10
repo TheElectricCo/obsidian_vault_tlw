@@ -16,12 +16,12 @@ tags:
 > [!abstract] In één oogopslag
 > **Wanneer:** alleen bij [[002 - Akros - Draaiboek#Optie 2 — Cymede is niet overtuigd|optie 2]], nadat Phenax uit de schaduwen heeft gesproken.
 > **Doel:** ongezien het veilinghuis bereiken en het masker van Varyas bemachtigen.
-> **Verloop:** het wachthuis → de kazernewijk → de Agora → de straten onder het terras → het veilinghuis → de kluis.
+> **Verloop:** het wachthuis → de kazernewijk → de Agora → de straten onder het terras → het veilinghuis → de kluis → Phenax spreekt.
 > **Motor:** de **Onrust** van de stad, een teller van 0 tot 6.
 > **Vijanden:** de wacht van Akros doet haar plicht. Doden is nooit nodig en maakt alles erger.
 
 > [!note] Wat hier nieuw is
-> Je handgeschreven notities zeggen alleen: *stealth door de stad en heist op de veiling*. De Onrust-teller, de etappes, de patrouilles en de DC's hieronder zijn voorstellen op basis van de regels van 2014. De ontknoping in de kluis volgt [[Voorbereiding]].
+> Je handgeschreven notities zeggen alleen: *stealth door de stad en heist op de veiling*. De Onrust-teller, de etappes, de patrouilles en de DC's hieronder zijn voorstellen op basis van de regels van 2014. De goblin aan de zij-ingang komt uit [[Voorbereiding]]. Het masker ligt werkelijk in de kluis; het eerdere plan met de lege sokkel en de tiefling is vervallen.
 
 ## Verwijzingen
 
@@ -244,11 +244,87 @@ Bij **Onrust 6** staan er twee huiswachten in de dienstgang en is het licht over
 >
 > Daarachter is een kale ruimte, zonder ramen, zonder kisten, zonder iets wat een kluis tot een kluis maakt. Eén smalle baan maanlicht valt uit een opening in het dak en raakt precies het midden van de vloer. Daar staat een stenen sokkel. Op de sokkel staat een bronzen houder, gevormd om een gezicht te dragen.
 >
-> De houder is leeg.
+> En daarin rust een gezicht.
 >
-> Achter jullie valt de deur dicht.
+> Het is van goud, dof geworden als oud geld. De trekken zijn die van niemand: een rechte neus, een gesloten mond, twee lege ogen waar het maanlicht doorheen valt tot op de steen erachter. Geen edelstenen, geen krullen, geen naam. Wie het zo ziet liggen, begrijpt niet waarom iemand er een stad voor zou afsluiten.
+>
+> Aan een lint om de houder hangt een loodje met een cijfer: XVII.
 
-Wat volgt, staat in [[Voorbereiding]]: de stem uit de donkere hoek, en de tiefling die in het maanlicht stapt.
+**Het masker van Varyas** ligt er werkelijk. Het is kavel XVII van de veiling.
+
+- **Buitenzijde:** glad, onopvallend goud. Het masker van een [[Dodenmaskers van Theros|Teruggekeerde]].
+- **Binnenzijde:** bedekt met fijne inscripties, haarfijn en in code. Zichtbaar zodra iemand het omdraait. Wat er staat, is nog niet vastgelegd; zie de brief aan [[Darius Voss|Darius]] in [[The Last Wish/Sessions/000 - Backstories/Log/Darius|zijn proloog]].
+- **[[Plink Bugmoss (RIB)|Plink]]** herkent het masker zodra hij het ziet.
+
+> [!note] Voorstel: de houder
+> De bronzen houder rust op een veer. Intelligence (Investigation) **DC 14** om dat op te merken. Wie het masker optilt zonder het gewicht te vervangen, laat diep in het huis een bel luiden: **Onrust +2**, en de huiswacht is er na twee rondes. Het gewicht ongemerkt vervangen: Dexterity (Sleight of Hand) **DC 15**. Het masker weegt ongeveer zoveel als een volle beurs munten.
+
+### Phenax spreekt
+
+Zodra iemand het masker in handen heeft, hoe dan ook, neemt de schaduw het woord. Hij is nergens te zien.
+
+> [!quote] Voorlezen — het maanlicht dooft
+> Het licht uit het dak wordt smaller. Niet door een wolk: de opening zelf lijkt zich te sluiten, als een oog dat dichtvalt. Jullie schaduwen op de vloer worden langer dan het licht verklaart, en kruipen naar elkaar toe tot ze één vlek zijn, midden in de kamer.
+>
+> De vlek spreekt.
+>
+> **‘Daar is het. Laat me kijken. Nee, houd het stil. Houd het in het licht.’**
+>
+> Een lange adem, van iemand die jaren niet durfde te ademen.
+>
+> **‘Het is kleiner dan ik me herinner. Dat is het ergste van een gezicht kwijtraken, weten jullie dat? Je vergeet hoe groot je was.’**
+
+> [!quote] Voorlezen — wat het is
+> **‘Ze noemen het het masker van Varyas. Ze zeggen de naam zacht en weten niet waarom. Ik zal het jullie zeggen, want jullie hebben het verdiend, en omdat de waarheid een munt is die ik zelden uitgeef: Varyas was een man die naar beneden ging om iets te weten te komen. Hij kwam terug zonder gezicht, zonder verleden, en zonder het geheim waarvoor hij was gegaan.’**
+>
+> **‘Maar hij was slim. Hij had het opgeschreven voor hij vertrok. Aan de binnenkant. Draai het maar om.’**
+>
+> **‘Die man was ik. Dat gezicht is het mijne. En wat erin gegrift staat, is het enige wat ik ooit heb geweten dat de moeite van het onthouden waard was.’**
+
+> [!quote] Voorlezen — de waarschuwing
+> **‘Zet het niet op. Ik zeg het vriendelijk, en ik zeg het één keer. Het past maar één gezicht, en het is niet mild voor wie het probeert.’**
+>
+> **‘En verkoop het niet. Ik ken de prijzen die in dit huis geboden worden. Ik heb ze zelf laten bieden. Er is hier vannacht meer dan één koper, en de ergste van hen betaalt niet met goud.’**
+>
+> De stem wordt lager, en voor het eerst klinkt er iets in wat geen spel is.
+>
+> **‘Beneden telt iemand de doden. Hij telt ze niet zoals Erebos ze telt, als schuld. Hij telt ze als soldaten. Ik heb ooit geweten hoe je zo iemand tegenhoudt. Het staat in jullie handen.’**
+
+> [!quote] Voorlezen — de opdracht
+> **‘Dus. Draag het de stad uit. Niet morgen: nu, terwijl de nacht nog aan mijn kant staat. Breng het naar de brug. Verder kan ik niet komen, en dichterbij durf ik niet.’**
+>
+> **‘Jullie hoeven me niet te vertrouwen. Dat doet niemand, en wie het wel doet, heeft er spijt van. Maar bedenk dit: iedereen in deze stad wil dat masker hebben. Ik ben de enige die wil dat jullie het levend dragen.’**
+>
+> De schaduwen glijden terug naar de voeten waar ze bij horen. Het maanlicht keert terug, breed en gewoon.
+>
+> Ergens in het huis gaat een deur open.
+
+> [!example] Rollenspel — Phenax antwoordt
+> Laat de groep vragen stellen voordat de schaduwen zich terugtrekken. Phenax antwoordt graag, en nooit helemaal.
+
+| Als ze vragen | Zegt hij | De waarheid |
+| --- | --- | --- |
+| *Wie heeft je verraden?* | **‘Iemand die ik de weg naar buiten heb gewezen. Ondankbaarheid is de enige zonde waar ik niet tegen kan.’** | Nog niet vastgelegd |
+| *Wat staat erin?* | **‘Als ik dat wist, had ik jullie niet nodig.’** | Hij weet het werkelijk niet meer: een Teruggekeerde verliest zijn herinneringen |
+| *Waarom wij?* | **‘Omdat jullie de brug over konden. En omdat ieder van jullie al een reden had om te komen. Ik heb alleen de redenen op een rij gelegd.’** | Hij heeft hen met een list naar Akros gelokt; zie [[1ste versie overkoepelend verhaal]] |
+| *Wat krijgen wij ervoor?* | **‘Wat wensen jullie? Nee, zeg het nog niet. Wensen worden duurder als je ze hardop zegt.’** | Hij belooft niets wat hij moet nakomen |
+| *Waar is Anax?* | Een stilte. **‘Dat is een andere vraag dan jullie denken. Stel haar opnieuw als jullie de binnenkant hebben gelezen.’** | Hij weet meer dan hij zegt; zie [[1ste versie overkoepelend verhaal#Anax en Morcath\|Anax en Morcath]] |
+
+> [!secret] Voor de DM
+> - Phenax is stervende en te zwak om de brug over te steken. Daarom spreekt hij alleen door schaduwen, en daarom moet het masker naar hem toe.
+> - Hij liegt niet over het masker. Hij verzwijgt wel hoe hij de groep hierheen heeft gekregen.
+> - De zin over wie ‘de doden telt als soldaten’ wijst vooruit naar Morcath, zonder zijn naam te noemen.
+> - **Nieuw in deze tekst:** dat het masker naar *de brug* moet, de waarschuwing om het niet op te zetten en de toespeling op Morcath zijn invulling van mij. Pas aan of schrap wat niet past.
+
+**Als iemand het masker toch opzet:** nog niet vastgelegd. Een veilige keuze voor vanavond: het masker weigert. Het blijft koud en glad en hecht zich niet, en de stem zegt alleen: **‘Ik zei het vriendelijk.’**
+
+### De weg terug
+
+Het masker hebben is het halve werk. Het huis uit en de stad door gelden dezelfde regels als op de heenweg, met de Onrust waar ze nu staat.
+
+- Luidde de bel, dan staat de huiswacht in de dienstgang en is de zij-ingang de enige weg die nog open is.
+- De goblin wil zijn aandeel, of hij wil mee: hij weet wat er met hem gebeurt als het masker morgen weg is.
+- Bij **Onrust 5** wacht [[IANTHE|Ianthe]] onder aan de diensttrap. Zie hieronder.
 
 ---
 
@@ -266,6 +342,7 @@ Betrapt worden beëindigt de sessie niet. Het verandert haar.
 ## Vóór de sessie
 
 - [ ] Hoe laat is de veiling, en ligt het masker nu werkelijk in het huis? Zie de kalender in het [[002 - Akros - Draaiboek#Nog te beslissen vóór de sessie|draaiboek]].
-- [ ] Wie is de tiefling in de kluis? [[Voorbereiding]] laat haar naam nog open.
+- [ ] Wat staat er aan de binnenzijde van het masker, en wat gebeurt er als iemand het opzet?
+- [ ] Waar wil Phenax het masker ontvangen? De tekst zegt nu: bij de brug.
 - [ ] Is Theron Kalies vannacht in zijn kantoor?
 - [ ] Draagt iemand in de groep een harnas met disadvantage op Stealth?
