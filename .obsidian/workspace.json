@@ -34,9 +34,21 @@
               "icon": "layout-dashboard",
               "title": "Player screen controller"
             }
+          },
+          {
+            "id": "dae553f3828ceb0d",
+            "type": "leaf",
+            "state": {
+              "type": "video",
+              "state": {
+                "file": "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4"
+              },
+              "icon": "lucide-file",
+              "title": "02-Colossus-of-Akros_Animated"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -350,8 +362,11 @@
       }
     ]
   },
-  "active": "fcb6a18388ee5362",
+  "active": "dae553f3828ceb0d",
   "lastOpenFiles": [
+    "The Last Wish/Artefacts/Scenery/Akros/03-Lower-Gate.png",
+    "The Last Wish/Artefacts/Scenery/Akros/04-Upper-Gate.png",
+    "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4",
     "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros.png",
     "The Last Wish/Sessions/002 - Akros/Muziek - Sessie 2.md",
     "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
@@ -373,12 +388,9 @@
     "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis.jpg",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg",
-    "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis.jpg",
-    "The Last Wish/Sessions/002 - Akros/Battlemaps/01-Troonzaal-Geschilderd.jpg",
     "The Last Wish/Artefacts/NPCS/Akros/07 - Theron Kalies - Meester van het Laatste Bod.md",
     "D&D 5E/Base Edition/Monsters/Thug.md",
     "D&D 5E/Mythic Oddysseys Of Theros/Monsters/Fleecemane Lion.md",
-    "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4",
     "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md.tmp.62974.6e9619b6d0a1",
     "The Last Wish/Artefacts/Scenery/Akros/15-Arena_Animated.mp4",
     "The Last Wish/Sessions/002 - Akros/Battlemaps",
