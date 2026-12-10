@@ -65,16 +65,18 @@
             "id": "eef238a54f9ac801",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg"
+                "file": "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "02-Wachthuis-Geschilderd"
+              "icon": "lucide-file",
+              "title": "002 - Akros - Draaiboek"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -108,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "kolossus akros",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -388,10 +390,12 @@
       }
     ]
   },
-  "active": "163fb67e056ee23d",
+  "active": "eef238a54f9ac801",
   "lastOpenFiles": [
-    "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis.jpg",
+    "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg",
+    "D&D 5E/Base Edition/Magic Items/Potion of Healing.md",
     "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
+    "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis.jpg",
     "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
     "The Last Wish/Artefacts/Maps/Akros.png",
     "The Last Wish/Sessions/002 - Akros/Personages/IANTHE.md",
@@ -413,8 +417,6 @@
     "The Last Wish/Sessions/002 - Akros/Battlemaps/05-Nachtelijke-straten-Geschilderd.jpg",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/05-Nachtelijke-straten-DM.jpg",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/05-Nachtelijke-straten.jpg",
-    "The Last Wish/Sessions/002 - Akros/Battlemaps/04-Huis-van-de-Gouden-Lier.jpg",
-    "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg",
     "The Last Wish/Artefacts/NPCS/Akros/07 - Theron Kalies - Meester van het Laatste Bod.md",
     "D&D 5E/Base Edition/Monsters/Thug.md",
     "D&D 5E/Mythic Oddysseys Of Theros/Monsters/Fleecemane Lion.md",
@@ -430,7 +432,6 @@
     "The Last Wish/Locations/Akros/THE TITAN STAIRS.md",
     "The Last Wish/Locations/Akros/THE AKROAN - Army of Akros.md",
     "The Last Wish/Locations/Akros/De brug van Phanarax.md",
-    "The Last Wish/Locations/Akros/AKROS - The city of wishes.md",
     "The Last Wish/Sessions/002 - Akros/Personages",
     "The Last Wish/Sessions/Opnames/Farore/2026-10-29T19-22-06-856Z-85d7fb5b/Audio/00097-96-00.wav",
     "Untitled 2.canvas",
