@@ -26,9 +26,9 @@
               "type": "ttrpg-tools-screen-controller",
               "state": {
                 "payload": {
-                  "kind": "video",
-                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4?1792940171477",
-                  "filePath": "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4"
+                  "kind": "image",
+                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/NPCS/Akros/Portretten/02-Ianthe-v2.png?1792946667365",
+                  "filePath": "The Last Wish/Artefacts/NPCS/Akros/Portretten/02-Ianthe-v2.png"
                 }
               },
               "icon": "layout-dashboard",
@@ -37,6 +37,20 @@
           },
           {
             "id": "dae553f3828ceb0d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Last Wish/Sessions/002 - Akros/Personages/IANTHE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "IANTHE"
+            }
+          },
+          {
+            "id": "c6959eafc56e7166",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -50,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -342,9 +356,9 @@
                   "type": "ttrpg-tools-screen-view",
                   "state": {
                     "payload": {
-                      "kind": "video",
-                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4?1792940171477",
-                      "filePath": "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4"
+                      "kind": "image",
+                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/NPCS/Akros/Portretten/02-Ianthe-v2.png?1792946667365",
+                      "filePath": "The Last Wish/Artefacts/NPCS/Akros/Portretten/02-Ianthe-v2.png"
                     }
                   },
                   "icon": "monitor-up",
@@ -364,8 +378,10 @@
       }
     ]
   },
-  "active": "dae553f3828ceb0d",
+  "active": "c6959eafc56e7166",
   "lastOpenFiles": [
+    "The Last Wish/Sessions/002 - Akros/Personages/IANTHE.md",
+    "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
     "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4",
     "The Last Wish/Artefacts/Scenery/Akros/03-Lower-Gate.png",
     "The Last Wish/Artefacts/Scenery/Akros/04-Upper-Gate.png",
@@ -373,7 +389,6 @@
     "The Last Wish/Sessions/002 - Akros/Muziek - Sessie 2.md",
     "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
     "The Last Wish/Artefacts/Items/Loep van de Tweede Blik.md",
-    "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
     "The Last Wish/Sessions/002 - Akros/De Nachtmerrie van Plink.md",
     "The Last Wish/Sessions/002 - Akros/Voorbereiding.md",
     "The Last Wish/Sessions/002 - Akros/Het Oordeel van Iroas - Arena.md",
@@ -395,7 +410,6 @@
     "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md.tmp.62974.6e9619b6d0a1",
     "The Last Wish/Artefacts/Scenery/Akros/15-Arena_Animated.mp4",
     "The Last Wish/Sessions/002 - Akros/Battlemaps",
-    "The Last Wish/Sessions/002 - Akros/Personages/IANTHE.md",
     "The Last Wish/Sessions/002 - Akros/Personages/CYMEDE.md",
     "The Last Wish/Sessions/002 - Akros/Preparation",
     "The Last Wish/Locations/Theros.md",
