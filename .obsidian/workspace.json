@@ -27,8 +27,8 @@
               "state": {
                 "payload": {
                   "kind": "image",
-                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Sessions/002%20-%20Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg?1796907099079",
-                  "filePath": "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg"
+                  "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Sessions/002%20-%20Akros/Battlemaps/01-Troonzaal-Geschilderd.jpg?1796907099090",
+                  "filePath": "The Last Wish/Sessions/002 - Akros/Battlemaps/01-Troonzaal-Geschilderd.jpg"
                 }
               },
               "icon": "layout-dashboard",
@@ -65,6 +65,30 @@
             "id": "eef238a54f9ac801",
             "type": "leaf",
             "state": {
+              "type": "image",
+              "state": {
+                "file": "The Last Wish/Artefacts/Maps/Akros.png"
+              },
+              "icon": "lucide-image",
+              "title": "Akros"
+            }
+          },
+          {
+            "id": "074faaa75cae65d5",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "The Last Wish/Sessions/002 - Akros/Battlemaps/01-Troonzaal-Geschilderd.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "01-Troonzaal-Geschilderd"
+            }
+          },
+          {
+            "id": "63dbbde368c0d0d5",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
                 "file": "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
@@ -76,7 +100,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -369,8 +393,8 @@
                   "state": {
                     "payload": {
                       "kind": "image",
-                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Sessions/002%20-%20Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg?1796907099079",
-                      "filePath": "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg"
+                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Sessions/002%20-%20Akros/Battlemaps/01-Troonzaal-Geschilderd.jpg?1796907099090",
+                      "filePath": "The Last Wish/Sessions/002 - Akros/Battlemaps/01-Troonzaal-Geschilderd.jpg"
                     }
                   },
                   "icon": "monitor-up",
@@ -390,15 +414,16 @@
       }
     ]
   },
-  "active": "eef238a54f9ac801",
+  "active": "63dbbde368c0d0d5",
   "lastOpenFiles": [
-    "The Last Wish/Sessions/002 - Akros/De Nachtmerrie van Plink.md",
+    "The Last Wish/Sessions/002 - Akros/Battlemaps/01-Troonzaal-Geschilderd.jpg",
+    "The Last Wish/Artefacts/Maps/Akros.png",
     "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
+    "The Last Wish/Sessions/002 - Akros/De Nachtmerrie van Plink.md",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg",
     "D&D 5E/Base Edition/Magic Items/Potion of Healing.md",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis.jpg",
     "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
-    "The Last Wish/Artefacts/Maps/Akros.png",
     "The Last Wish/Sessions/002 - Akros/Personages/IANTHE.md",
     "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4",
     "The Last Wish/Artefacts/Scenery/Akros/03-Lower-Gate.png",
