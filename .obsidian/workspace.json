@@ -39,12 +39,14 @@
             "id": "dae553f3828ceb0d",
             "type": "leaf",
             "state": {
-              "type": "video",
+              "type": "markdown",
               "state": {
-                "file": "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4"
+                "file": "The Last Wish/Sessions/002 - Akros/002 - Akros - Draaiboek.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "02-Colossus-of-Akros_Animated"
+              "title": "002 - Akros - Draaiboek"
             }
           }
         ],
@@ -364,9 +366,9 @@
   },
   "active": "dae553f3828ceb0d",
   "lastOpenFiles": [
+    "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4",
     "The Last Wish/Artefacts/Scenery/Akros/03-Lower-Gate.png",
     "The Last Wish/Artefacts/Scenery/Akros/04-Upper-Gate.png",
-    "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros_Animated.mp4",
     "The Last Wish/Artefacts/Scenery/Akros/02-Colossus-of-Akros.png",
     "The Last Wish/Sessions/002 - Akros/Muziek - Sessie 2.md",
     "The Last Wish/Sessions/002 - Akros/De Steenlezer - Winkel van Darius.md",
@@ -387,7 +389,6 @@
     "The Last Wish/Sessions/002 - Akros/Battlemaps/04-Huis-van-de-Gouden-Lier.jpg",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis-Geschilderd.jpg",
     "The Last Wish/Sessions/002 - Akros/Battlemaps/03-Veilinghuis.jpg",
-    "The Last Wish/Sessions/002 - Akros/Battlemaps/02-Wachthuis-Geschilderd.jpg",
     "The Last Wish/Artefacts/NPCS/Akros/07 - Theron Kalies - Meester van het Laatste Bod.md",
     "D&D 5E/Base Edition/Monsters/Thug.md",
     "D&D 5E/Mythic Oddysseys Of Theros/Monsters/Fleecemane Lion.md",
