@@ -29,6 +29,7 @@ tags:
 - **Darius:** [[De Steenlezer - Winkel van Darius]]
 - **Plink:** [[De Nachtmerrie van Plink]]
 - **Battlemaps:** [[Battlemaps - Sessie 2]]
+- **Muziek:** [[Muziek - Sessie 2]]
 - **Arena (optie 2):** [[Het Oordeel van Iroas - Arena]]
 - **Stealthmissie (optie 2):** [[Nacht over Akros - Stealth]]
 - **Vorige sessie:** [[001 - Phanarax Brug]]
