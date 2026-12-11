@@ -371,47 +371,6 @@
       "farore-session-recorder:Tales from Farore — open het kompas": false
     }
   },
-  "floating": {
-    "id": "f549021776a490e8",
-    "type": "floating",
-    "children": [
-      {
-        "id": "902727cadbf098dc",
-        "type": "window",
-        "children": [
-          {
-            "id": "ab7e9109f68f98fa",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "fcb6a18388ee5362",
-                "type": "leaf",
-                "state": {
-                  "type": "ttrpg-tools-screen-view",
-                  "state": {
-                    "payload": {
-                      "kind": "image",
-                      "source": "app://2f56cda7fcaf252194559fc1b61257804234/Users/codelens/Development/Vaults/Farore%20Vault/The%20Last%20Wish/Artefacts/Scenery/Akros/29-The-Pilgrim-Road.png?1792943510815",
-                      "filePath": "The Last Wish/Artefacts/Scenery/Akros/29-The-Pilgrim-Road.png"
-                    }
-                  },
-                  "icon": "monitor-up",
-                  "title": "Screen"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 352,
-        "y": 95,
-        "width": 1024,
-        "height": 800,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
   "active": "e4d9e01622a4fe50",
   "lastOpenFiles": [
     "The Last Wish/Sessions/002 - Akros/De Nachtmerrie van Plink.md",
